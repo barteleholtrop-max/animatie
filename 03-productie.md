@@ -49,7 +49,7 @@ Het gezicht kan veranderen tussen wijde shots en close-ups. In een **wijd shot**
     Mogelijk handig voor: **startbeelden** van sfeervolle shots, **thumbnails/omslagen**, **posters** per seizoen en beelden van de **echte boerderij**. Testen of de klei-look blijft; het model trekt naar realistisch.
   - **Voorstel**: Elements als hoofdroute voor alle personages. Soul ID eventueel testen voor de klei-Bart of de klei-Rianne (480p/goedkope test), om te zien of het de klei-look vasthoudt.
 - **Cinema Studio 4.0 (Higgsfield), met "AI-director"** (uitgezocht op 2026-12-08):
-  - De AI-director **vult je prompt automatisch aan als regisseur**: camera, licht, tempo, genre.
+  - De AI-director heet **Astra 6** (volgens de cursus; via de Higgsfield-koppeling zelf kon ik hem niet terugvinden). Hij maakt van een geschreven prompt een **lopende video**, zorgt voor een **logisch verloop** en **vult details aan**: camera, licht, tempo, genre.
   - Je kunt zelf kiezen: **camera, lens, diafragma** (hoe groot het diafragma, hoe meer blur en bokeh), **montagetempo, genre, tijdperk, lichtopstelling** en **kleurenpalet**.
   - Video's van 4–30 sec, staand 9:16, **480p**/720p/1080p. Een startbeeld en een eindbeeld, en tot 30 referentiebeelden (personages, plek, stijl).
   - **Kansen**: blur, bokeh en een wijds gevoel stel je met lens en diafragma in, in plaats van ze met woorden te vragen. En als we **elke aflevering dezelfde instellingen** gebruiken, ziet de serie er steeds hetzelfde uit.
@@ -85,6 +85,16 @@ Het storyboard mag ook heel simpel beginnen: een snelle schets of een paar steek
   - Noteer bij een goedgekeurd shot altijd het startbeeld, de prompt, het model en (als de tool die geeft) de *seed*.
   - Lijkt de nieuwe versie te veel af te wijken, dan kunnen we de goedgekeurde 480p-versie ook **opschalen** (upscale) naar 1080p.
 - Stilstaande startbeelden zijn goedkoop: maak die gerust meteen in hoge kwaliteit, want ze bepalen hoe het shot eruitziet.
+
+## Werken met Astra 6 (AI-director)
+Astra 6 vult aan wat je niet zegt. Dat is handig, maar bij ons mag hij **niets aan de personages en de stijl veranderen**. Daarom:
+- **Wat vastligt, geven we altijd zelf mee**: de vaste stijlzin, de @elementen met hun charactersheets, en de vaste camera-instellingen. Astra 6 mag alleen invullen wat nog open is: verloop, kleine handelingen, timing.
+- **Zeg ook wat er níet bij mag**, bijvoorbeeld: *no extra characters, no text on screen, keep the claymation look, do not change the characters' appearance.*
+- **Lees de aangevulde prompt** als je die kunt zien. Staat er iets in dat niet klopt met een personagekaart, haal het weg.
+- **Bewaar de aangevulde prompt** in de tabel "Takes" van de aflevering. Dat is de prompt die echt gebruikt is, en die heb je nodig om een goede take later terug te halen.
+- **Per niveau**:
+  - **Beginner**: korte prompt (antwoorden op de ⭐-vragen) + vaste stijlzin + elementen, en Astra 6 maakt er een scène van. Goed om te leren wat werkt.
+  - **Gevorderd**: zelf het scène-sjabloon invullen (`08-scene-prompt.md`), met shots en tijden. Astra 6 vult alleen nog de kleine details aan. Zo heb je meer controle over continuïteit.
 
 ## Fouten oplossen
 Zie `08-scene-prompt.md`: kijk naar actie, continuïteit en camera. Komt dezelfde fout steeds terug? Verbeter dan eerst de **referentie** of de **prompt**, en pas daarna maak je een nieuwe take.

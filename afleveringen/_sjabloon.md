@@ -35,7 +35,7 @@
 | 2 | 4 s | | | | [ ] | [ ] |
 
 ## Takes
-| Take | Prompt (link of plak) | Wat ging er mis | Wat wilde ik | Fout in: referentie / prompt / losse fout |
+| Take | Prompt (link of plak), ook de door Astra 6 aangevulde versie | Wat ging er mis | Wat wilde ik | Fout in: referentie / prompt / losse fout |
 |---|---|---|---|---|
 | 1 | | | | |
 | 2 | | | | |

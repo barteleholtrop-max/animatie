@@ -10,8 +10,8 @@ We beginnen als beginners. Daarom zijn er drie niveaus. Je beantwoordt de vragen
 
 | Niveau | Wanneer | Wat erbij komt |
 |---|---|---|
-| **Beginner** (nu) | Eerste weken | Alleen de vragen met ⭐ hieronder. Simpel houden, leren wat werkt |
-| **Gevorderd** | Na ± 1 maand / 8 video's | Alle vragen van deel 1 en 2: camera, beweging, geluid, wat niet mag |
+| **Beginner** (nu) | Eerste weken | Alleen de vragen met ⭐ hieronder. Simpel houden, leren wat werkt. De AI-director (Astra 6) vult het verloop aan |
+| **Gevorderd** | Na ± 1 maand / 8 video's | Alle vragen van deel 1 en 2: camera, beweging, geluid, wat niet mag. Zelf het scène-sjabloon met shots en tijden invullen |
 | **Expert** | Na ± 3 maanden | Zelf aan te vullen op basis van `leerlog.md` (bv. lenzen, kleurgradatie, ritme, vervolgshots) |
 
 **Huidig niveau: Beginner** (sinds 2026-12-08)
