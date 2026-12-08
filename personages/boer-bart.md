@@ -38,4 +38,5 @@ Neutrale houding, neutrale gezichtsuitdrukking, effen grijze achtergrond, gelijk
 **Geen** extra gezichten, uitdrukkingen of hoeken op het sheet: meerdere gezichten kunnen voor de AI aanvoelen als verschillende personages en een **conflict** geven. Emoties maken we in de prompt van het shot.
 
 - Charactersheet (klei-versie): _bestand/link_
+- Higgsfield-element: _@naam en ID_
 - Goedgekeurd op: _datum_

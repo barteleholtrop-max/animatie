@@ -86,6 +86,17 @@ Het storyboard mag ook heel simpel beginnen: een snelle schets of een paar steek
   - Lijkt de nieuwe versie te veel af te wijken, dan kunnen we de goedgekeurde 480p-versie ook **opschalen** (upscale) naar 1080p.
 - Stilstaande startbeelden zijn goedkoop: maak die gerust meteen in hoge kwaliteit, want ze bepalen hoe het shot eruitziet.
 
+## GitHub en Higgsfield: Claude als brug
+Er is geen directe koppeling tussen GitHub en Higgsfield. Wel kan Claude in één sessie bij **allebei**:
+1. Claude leest uit GitHub de afspraken: stijlzin, personagekaarten, promptvragen, scène-sjabloon.
+2. Claude maakt daarmee de prompts en zet ze klaar in Higgsfield (beelden, video, elementen).
+3. Claude schrijft terug in GitHub wat er gebruikt is: prompt, model, instellingen, take-nummer en de **link of ID** van het resultaat.
+
+Afspraken:
+- **Credits**: Claude laat altijd eerst de kosten zien en wacht op een "ja" voordat er iets gemaakt wordt. Proefversies in 480p.
+- **Bestanden**: beelden en video's blijven in Higgsfield (of de gedeelde map). In GitHub staan alleen de afspraken, prompts en links.
+- **Elementen**: de ID van elk element komt op de personagekaart. Zo gebruikt iedereen altijd hetzelfde element.
+
 ## Werken met Astra 6 (AI-director)
 Astra 6 vult aan wat je niet zegt. Dat is handig, maar bij ons mag hij **niets aan de personages en de stijl veranderen**. Daarom:
 - **Wat vastligt, geven we altijd zelf mee**: de vaste stijlzin, de @elementen met hun charactersheets, en de vaste camera-instellingen. Astra 6 mag alleen invullen wat nog open is: verloop, kleine handelingen, timing.
