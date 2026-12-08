@@ -71,5 +71,5 @@ Voorbeeld (Engels, zo begrijpt de AI het meestal het best):
 |---|---|---|
 | 2026-12-08 | 1.0 | Eerste vragenlijst, niveau Beginner |
 | 2026-12-08 | 1.1 | Shotvraag "onscherpe voorgrond" toegevoegd |
-| 2026-12-08 | 1.3 | Cameravragen verwijzen naar de spiekbrief `07-camera.md` |
 | 2026-12-08 | 1.2 | Shotvraag "bokeh" toegevoegd; stijl-prompt: wijds, cinematisch gevoel |
+| 2026-12-08 | 1.3 | Cameravragen verwijzen naar de spiekbrief `07-camera.md` |
