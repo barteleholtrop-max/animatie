@@ -18,6 +18,8 @@ Eén keer per maand gebruiken we dit om `05-promptvragen.md` en `03-productie.md
 | 2026-12-08 | Cursus CINEIMAGE (Soul) | Decorbeelden zonder personages: expliciet "geen mensen of figuren" zeggen | Voor lege decorbeelden |
 | 2026-12-08 | Cursus (beide skills) | Beide zijn gemaakt voor **realistische** beelden (huid, telefoonkwaliteit, fotorealisme). Voor ons vervangen door klei-zinnen | Eigen klei-versie maken |
 | 2026-12-08 | (cursus) | Soul Cinema (Higgsfield) is goed voor bioscoopachtige foto's | Als optie opgenomen in `03-productie.md`; nog testen met klei-look |
+| 2026-12-08 | Cursus les 5 (Shot sizes & prompting) | Scène-sjabloon: scène-context, referenties met een taak, shots met tijden, continuïteit en geluid. Laatste eindtijd = videolengte | `08-scene-prompt.md` |
+| 2026-12-08 | Cursus les 5 (Shot sizes & prompting) | Zelfde fout in elke take: eerst referentie of prompt verbeteren, niet blind opnieuw genereren | Beslistabel in `08-scene-prompt.md`, takes-tabel in afleveringssjabloon |
 | 2026-12-08 | (Bart) | Regel van derden om het beeld in te delen | Stijlgids, shotvragen en camera-spiekbrief |
 | 2026-12-08 | Cursus les 5 (Camera) | Eerst shotgrootte, dan hoek, dan beweging; bij een test één camerakeuze tegelijk veranderen; vaste reeks wijd → medium → close-up | Spiekbrief `07-camera.md` |
 | 2026-12-08 | Cursus les 4 | Het gezicht kan veranderen tussen wijde shots en close-ups | Aanpak in `03-productie.md`: simpele gezichten, herkenning van ver, knippen in plaats van inzoomen |

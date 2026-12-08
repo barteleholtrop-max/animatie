@@ -34,6 +34,12 @@
 | 1 | 3 s | | | | [ ] | [ ] |
 | 2 | 4 s | | | | [ ] | [ ] |
 
+## Takes
+| Take | Prompt (link of plak) | Wat ging er mis | Wat wilde ik | Fout in: referentie / prompt / losse fout |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+
 ## Evaluatie (direct na het maken)
 - **Wat ging goed?**
 - **Wat ging mis of kostte veel pogingen?**

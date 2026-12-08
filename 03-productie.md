@@ -86,6 +86,9 @@ Het storyboard mag ook heel simpel beginnen: een snelle schets of een paar steek
   - Lijkt de nieuwe versie te veel af te wijken, dan kunnen we de goedgekeurde 480p-versie ook **opschalen** (upscale) naar 1080p.
 - Stilstaande startbeelden zijn goedkoop: maak die gerust meteen in hoge kwaliteit, want ze bepalen hoe het shot eruitziet.
 
+## Fouten oplossen
+Zie `08-scene-prompt.md`: kijk naar actie, continuïteit en camera. Komt dezelfde fout steeds terug? Verbeter dan eerst de **referentie** of de **prompt**, en pas daarna maak je een nieuwe take.
+
 ## Leren en verbeteren
 - Na elke video: evaluatie invullen in het afleveringsbestand en de les in `leerlog.md` zetten.
 - Elke maand: leerlog doorlezen, vragenlijst en werkwijze aanpassen, en kijken of we een niveau omhoog kunnen (zie `05-promptvragen.md`).
