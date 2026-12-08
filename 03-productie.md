@@ -43,6 +43,25 @@ Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzie
 - **Montage**: CapCut of DaVinci Resolve.
 - **Opslag**: één gedeelde map met per aflevering de beelden. Hier in GitHub alleen de afspraken, scripts en shotlijsten (geen grote videobestanden).
 
+## Storyboard: wel of niet?
+Een storyboard is een reeks stilstaande beelden, één per shot, die laat zien hoe de video eruit gaat zien. Je maakt het vóórdat je dure video's laat maken.
+
+Er zijn twee manieren:
+
+| Manier | Hoe | Wanneer |
+|---|---|---|
+| **Met storyboard (startbeelden)** | Per shot eerst een stilstaand beeld maken en goedkeuren, daarna dat beeld laten bewegen | **Avontuur** en **Klei en echt**: meerdere shots, meerdere personages, strenge eisen aan hetzelfde uiterlijk |
+| **Zonder storyboard** (zoals de UGC-skill uit de cursus) | Personage, plek en voorwerp als **aparte** referenties direct aan het videomodel geven. Niet eerst het personage in de plek "plakken" tot één startbeeld | **Bart vlogt**: één doorlopende "telefoonopname" waarin de beweging natuurlijk moet voelen |
+
+Waarom we voor de gewone afleveringen wél een storyboard maken:
+- Stilstaande beelden kosten veel minder credits dan video. Fouten vind je dus goedkoop.
+- Je controleert per shot of het personage klopt met de kaart, **voordat** het gaat bewegen.
+- Je ziet of de shots samen een verhaal vertellen.
+
+Waarom de UGC-skill het afraadt: als je het personage eerst in een samengevoegd beeld zet, oogt het in de video soms "opgeplakt" en beweegt het stijver. Bij een vlog telt die natuurlijke beweging zwaarder.
+
+Het storyboard mag ook heel simpel beginnen: een snelle schets of een paar steekwoorden per shot. De echte startbeelden maak je pas als het verhaal klopt.
+
 ## Credits besparen: eerst 480p, dan pas hoge kwaliteit
 - **Alle proefvideo's maken we in 480p.** Dat kost veel minder credits, en het is genoeg om beweging, compositie en verhaal te beoordelen.
 - Pas als een shot **goedgekeurd** is, maken we de definitieve versie in **1080p** (of 720p als 1080p te duur is of geen verschil maakt).
