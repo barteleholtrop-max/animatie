@@ -27,6 +27,21 @@ _In te vullen._ (Ideeën: "Boer Bart en de 1000 jaar", "Klei op de Boerderij", "
 
 Af en toe (bijvoorbeeld 1× per maand) een **"Klei en echt"-aflevering**: dezelfde scène in klei, en daarna de echte beelden van het erf.
 
+## Filmopties (formats)
+Naast de gewone avontuur-reel hebben we deze opties. Per aflevering kiezen we er één.
+
+| Format | Wat | Status |
+|---|---|---|
+| **Avontuur** | Klei-avontuur volgens de vaste opbouw hierboven | Hoofdformat |
+| **Klei en echt** | Scène in klei, daarna dezelfde plek of hetzelfde moment in het echt | Ongeveer 1× per maand |
+| **Bart vlogt** (UGC-stijl) | Klei-Bart (of Rianne, of Eke 824) praat recht in de camera, alsof die zichzelf filmt met de telefoon: "Goedemorgen vanaf het erf, vandaag..." | **Optie, nog testen** |
+| **Echt-UGC** | Bart of Rianne filmt zichzelf echt op het erf, als vervolg op een klei-aflevering | **Optie, nog testen** |
+
+### Over UGC
+UGC (*user-generated content*) zijn video's die eruitzien alsof iemand ze zelf met de telefoon filmt: persoonlijk en echt, niet als reclame.
+Er zijn AI-hulpmiddelen (bijvoorbeeld de UGC-workflow van Higgsfield) die van jouw eigen woorden een complete videoprompt maken.
+Die zijn gemaakt voor productvideo's met realistische personen. **Testen of de klei-look en de vaste personages behouden blijven**, voordat we dit format echt inzetten.
+
 ## De wereld
 - De boerderij in klei is een herkenbare, versimpelde versie van het echte erf: dezelfde schuur, dezelfde weide, dezelfde boom.
 - Belangrijke plekken krijgen een vaste naam en een eigen beschrijving (zie hieronder). Zo kan de kijker ze later in het echt terugvinden.

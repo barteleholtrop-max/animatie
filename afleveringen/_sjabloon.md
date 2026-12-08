@@ -1,5 +1,6 @@
 # Afl. [nr] – [titel]
 
+- **Format**: Avontuur / Klei en echt / Bart vlogt / Echt-UGC
 - **Seizoen**:
 - **Geplande datum**:
 - **Personages**:
