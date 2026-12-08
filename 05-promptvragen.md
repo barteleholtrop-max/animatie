@@ -43,7 +43,7 @@ Elke wijziging noteren we onderaan in de "Versiegeschiedenis".
 | ⭐ **Welke emotie** heeft het gezicht? | Nieuwsgierig, ogen wijd open |
 | **Waar** staat ze, en wat zie je op de achtergrond? | In de deuropening, wei met zon op de achtergrond |
 | **Wanneer**: licht en weer? | Vroege ochtend, zacht goudkleurig licht |
-| ⭐ **Camera**: hoe dichtbij en vanuit welke hoek? | Close-up, ooghoogte van de koe |
+| ⭐ **Camera**: hoe dichtbij en vanuit welke hoek? Wijd of close-up? | Close-up, ooghoogte van de koe |
 | ⭐ **Bokeh**: welke lichtjes glinsteren onscherp in de achtergrond? | Dauw in de zon, lampjes in de stal |
 | ⭐ **Onscherpe voorgrond**: wat staat er onscherp vooraan, en aan welke kant? | Grashalmen links onderin |
 | **Camerabeweging**? | Langzaam naar achteren (dolly out) |
@@ -61,7 +61,8 @@ Voorbeeld (Engels, zo begrijpt de AI het meestal het best):
 ## Vaste regels
 - **Eén handeling per shot.** Twee dingen tegelijk gaat vaak mis.
 - Personagebeschrijving **altijd letterlijk kopiëren** van de kaart. Niet zelf anders opschrijven (karakters veranderen niet!).
-- Altijd ook de **referentiebeelden** van de personages meegeven.
+- Altijd ook het **charactersheet** van de personages meegeven. Bij een close-up de gezicht-close-up extra benadrukken.
+- Van wijd naar close-up? Twee shots met een knip, niet inzoomen.
 - Eerst testen in **480p**, pas na goedkeuring in 720/1080p.
 - Werkt een prompt goed? Bewaar hem in het afleveringsbestand, met het model en de seed.
 

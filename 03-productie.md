@@ -20,6 +20,15 @@ Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzie
 4. **Stemmen vastleggen**: steeds dezelfde (eigen of AI-)stem per personage.
 5. Liever **veel korte shots (3–5 sec)** dan lange shots: daarin verandert minder.
 
+### Gezicht in wijde shots en close-ups
+Het gezicht kan veranderen tussen wijde shots en close-ups. In een **wijd shot** is het gezicht klein, dus de AI heeft weinig pixels en gaat zelf invullen. In een **close-up** moet hij veel detail verzinnen. Zo voorkom je dat:
+- **Simpele klei-gezichten.** Hoe eenvoudiger het gezicht (ronde ogen, simpele neus, weinig details), hoe minder er kan veranderen. Dit is een groot voordeel van de klei-stijl.
+- **Herkenning van ver.** Elk personage heeft kenmerken die je ook van ver ziet: silhouet, eigen kleur, petje of kleding, het gele oormerk "824" van Eke. In wijde shots herken je het personage daaraan, niet aan het gezicht.
+- **Close-ups altijd met de gezicht-close-up van het charactersheet.** Die geef je bij elk close-upshot extra mee als referentie.
+- **Niet in één shot van wijd naar close inzoomen.** Tijdens zo'n zoom bedenkt de AI het gezicht onderweg opnieuw. Maak er liever twee shots van: een wijd shot en een **knip** naar de close-up.
+- **Startbeelden eerst controleren.** Klopt het gezicht in het startbeeld van een close-up niet, verbeter dat beeld dan eerst (beeld bewerken). Pas daarna laat je het bewegen. Dat is goedkoper dan de video opnieuw maken.
+- **Vergelijken.** Leg bij elke aflevering de close-ups naast de gezicht-close-up van het charactersheet. Wijkt het af, dan keur je het af.
+
 ## Werkwijze per aflevering (± 3–5 uur)
 1. **Idee kiezen** uit `afleveringen/ideeen.md`.
 2. **Promptvragen** beantwoorden met `05-promptvragen.md` (voor wie, wat, waar, wanneer ...).
@@ -83,6 +92,7 @@ Het storyboard mag ook heel simpel beginnen: een snelle schets of een paar steek
 
 ## Checklist voor publicatie
 - [ ] Zien alle personages eruit zoals op hun kaart?
+- [ ] Is het gezicht in de close-ups gelijk aan het charactersheet, en zijn de personages in de wijde shots herkenbaar?
 - [ ] Haak in de eerste 3 seconden?
 - [ ] Eén duidelijke boodschap over de boerderij?
 - [ ] Ondertitels kloppen?

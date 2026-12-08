@@ -14,6 +14,7 @@
 - Kleuren:
 - Kleding / kenmerk:
 - **Eigen kleur**:
+- **Herkenbaar van ver** (silhouet, kleur, kleding, kenmerk dat je ook in een wijd shot ziet):
 
 ## Stem
 - Wie spreekt in / welke AI-stem en instelling:
