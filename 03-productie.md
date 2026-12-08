@@ -84,6 +84,16 @@ Manieren om het betaalbaar te houden:
 - **Goedkopere modellen testen** (bv. Seedance 2.0 Mini) en het verschil in het leerlog zetten.
 - **Eerst een ritme van 1 reel per week**, en pas opschalen als de werkwijze staat.
 
+**Aanbiedingen gezien op 2026-12-08 (jaarbetaling, actieprijzen):**
+
+| Abonnement | Prijs | Credits/maand | Dekt onze ± 3.900 credits? |
+|---|---|---|---|
+| Higgsfield Ultra 6K | € 80/mnd (was € 258), jaarlijks | 6.000 (± 400 Seedance-2.5-video's in 480p, of ± 170 shots in 720p) | Ja, met ruimte |
+| Higgsfield Team | € 45 per persoon/mnd, min. 2 | 1.000 per persoon | Nee |
+| OpenArt Plus / Pro | € 25 / € 41 per mnd, jaarlijks | 12.000 / 24.000 OpenArt-credits | Onbekend: eerst testen wat één shot kost |
+
+Tip bij Higgsfield Ultra: de eerste **7 dagen** zijn beeldmodellen (Nano Banana Pro, Seedream 5.0 Pro, GPT Image 2.6) **onbeperkt**. Gebruik die week om alle charactersheets en decorbeelden te maken.
+
 Prijzen veranderen vaak. Controleer ze per kwartaal en werk deze tabel bij.
 
 ## Storyboard: wel of niet?
