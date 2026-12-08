@@ -5,30 +5,45 @@ Daarna zet je de antwoorden met de formule onderaan om in een prompt.
 
 Tip: je kunt deze vragen ook aan Claude laten stellen. Zeg dan: "Stel me de promptvragen voor een nieuwe video."
 
+## Deze lijst groeit mee
+We beginnen als beginners. Daarom zijn er drie niveaus. Je beantwoordt de vragen van jouw niveau en alles daaronder.
+
+| Niveau | Wanneer | Wat erbij komt |
+|---|---|---|
+| **Beginner** (nu) | Eerste weken | Alleen de vragen met ⭐ hieronder. Simpel houden, leren wat werkt |
+| **Gevorderd** | Na ± 1 maand / 8 video's | Alle vragen van deel 1 en 2: camera, beweging, geluid, wat niet mag |
+| **Expert** | Na ± 3 maanden | Zelf aan te vullen op basis van `leerlog.md` (bv. lenzen, kleurgradatie, ritme, vervolgshots) |
+
+**Huidig niveau: Beginner** (sinds 2026-12-08)
+
+Na elke video vullen we de evaluatie in (zie `afleveringen/_sjabloon.md`) en de lessen gaan naar [`leerlog.md`](leerlog.md).
+**Eén keer per maand** bekijken we het leerlog en passen we deze vragenlijst aan: vragen toevoegen, schrappen of verbeteren, en eventueel een niveau omhoog.
+Elke wijziging noteren we onderaan in de "Versiegeschiedenis".
+
 ## Deel 1: de hele video (één keer per aflevering)
 
 | Vraag | Voorbeeld |
 |---|---|
-| **Voor wie** is deze video? | Gezinnen met kinderen; mensen uit de buurt |
-| **Waarom**: wat moet de kijker na afloop weten of voelen? | "Een Jersey-koe geeft romige melk"; glimlachen |
-| **Wat** gebeurt er in één zin? | Eke 824 wil als eerste naar buiten in de lente |
-| **Wie** spelen er mee? | Eke 824, Boer Bart |
-| **Waar** speelt het? | Stal, daarna de weide |
-| **Wanneer**: seizoen, moment van de dag, weer? | Lente, vroege ochtend, dauw en zon |
+| ⭐ **Voor wie** is deze video? | Gezinnen met kinderen; mensen uit de buurt |
+| ⭐ **Waarom**: wat moet de kijker na afloop weten of voelen? | "Een Jersey-koe geeft romige melk"; glimlachen |
+| ⭐ **Wat** gebeurt er in één zin? | Eke 824 wil als eerste naar buiten in de lente |
+| ⭐ **Wie** spelen er mee? | Eke 824, Boer Bart |
+| ⭐ **Waar** speelt het? | Stal, daarna de weide |
+| ⭐ **Wanneer**: seizoen, moment van de dag, weer? | Lente, vroege ochtend, dauw en zon |
 | **Welk gevoel** of welke toon? | Vrolijk en spannend, grappig einde |
 | **Hoe lang** en voor welk platform? | 45 sec, 9:16, alle platforms |
-| **Hoe eindigt** het? | Eke rent de wei in + "Kom het echt bekijken" |
+| ⭐ **Hoe eindigt** het? | Eke rent de wei in + "Kom het echt bekijken" |
 
 ## Deel 2: elk shot (3–5 seconden)
 
 | Vraag | Voorbeeld |
 |---|---|
-| **Wie** is in beeld? (naam van de personagekaart) | Eke 824 |
-| **Wat doet** die precies? (één handeling) | Duwt met haar neus de staldeur open |
-| **Welke emotie** heeft het gezicht? | Nieuwsgierig, ogen wijd open |
+| ⭐ **Wie** is in beeld? (naam van de personagekaart) | Eke 824 |
+| ⭐ **Wat doet** die precies? (één handeling) | Duwt met haar neus de staldeur open |
+| ⭐ **Welke emotie** heeft het gezicht? | Nieuwsgierig, ogen wijd open |
 | **Waar** staat ze, en wat zie je op de achtergrond? | In de deuropening, wei met zon op de achtergrond |
 | **Wanneer**: licht en weer? | Vroege ochtend, zacht goudkleurig licht |
-| **Camera**: hoe dichtbij en vanuit welke hoek? | Close-up, ooghoogte van de koe |
+| ⭐ **Camera**: hoe dichtbij en vanuit welke hoek? | Close-up, ooghoogte van de koe |
 | **Camerabeweging**? | Langzaam naar achteren (dolly out) |
 | **Geluid** in dit shot? | Krakende deur, vogels |
 | **Wat mag NIET** gebeuren? | Geen extra koeien, geen tekst in beeld |
@@ -47,3 +62,8 @@ Voorbeeld (Engels, zo begrijpt de AI het meestal het best):
 - Altijd ook de **referentiebeelden** van de personages meegeven.
 - Eerst testen in **480p**, pas na goedkeuring in 720/1080p.
 - Werkt een prompt goed? Bewaar hem in het afleveringsbestand, met het model en de seed.
+
+## Versiegeschiedenis
+| Datum | Versie | Wat veranderd |
+|---|---|---|
+| 2026-12-08 | 1.0 | Eerste vragenlijst, niveau Beginner |

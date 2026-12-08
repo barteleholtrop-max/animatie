@@ -33,6 +33,15 @@
 | 1 | 3 s | | | | [ ] | [ ] |
 | 2 | 4 s | | | | [ ] | [ ] |
 
+## Evaluatie (direct na het maken)
+- **Wat ging goed?**
+- **Wat ging mis of kostte veel pogingen?**
+- **Aantal pogingen / credits gebruikt**:
+- **Welke promptzin werkte heel goed?** (bewaren!)
+- **Welke vraag miste in de vragenlijst?**
+- **Welke vraag was overbodig?**
+- **Les voor de volgende keer** (overzetten naar `leerlog.md`):
+
 ## Posttekst
 - Tekst:
 - Vraag aan de kijker:

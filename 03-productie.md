@@ -45,6 +45,10 @@ Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzie
   - Lijkt de nieuwe versie te veel af te wijken, dan kunnen we de goedgekeurde 480p-versie ook **opschalen** (upscale) naar 1080p.
 - Stilstaande startbeelden zijn goedkoop: maak die gerust meteen in hoge kwaliteit, want ze bepalen hoe het shot eruitziet.
 
+## Leren en verbeteren
+- Na elke video: evaluatie invullen in het afleveringsbestand en de les in `leerlog.md` zetten.
+- Elke maand: leerlog doorlezen, vragenlijst en werkwijze aanpassen, en kijken of we een niveau omhoog kunnen (zie `05-promptvragen.md`).
+
 ## Checklist voor publicatie
 - [ ] Zien alle personages eruit zoals op hun kaart?
 - [ ] Haak in de eerste 3 seconden?
