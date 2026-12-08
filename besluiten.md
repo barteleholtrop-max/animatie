@@ -5,6 +5,7 @@
 |---|---|
 | 2026-12-08 | Deze repository is de plek voor alle afspraken over de serie |
 | 2026-12-08 | Formaat: staande reels (9:16), 30–60 sec, 1 à 2 per week |
+| 2026-12-08 | Proefvideo's altijd in 480p; pas na goedkeuring de definitieve versie in 1080p (of 720p) |
 
 ## Open vragen
 - [ ] Titel van de serie?

@@ -25,6 +25,7 @@ Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzie
 2. **Script** schrijven met het sjabloon `afleveringen/_sjabloon.md` (max. 60 sec, ± 100–130 woorden).
 3. **Shotlijst**: 6–12 shots van 3–5 sec.
 4. **Beelden maken**: per shot eerst een stilstaand beeld (met referenties), pas daarna dat beeld laten bewegen (beeld-naar-video).
+   **Proefversies altijd in 480p** (zie "Credits besparen" hieronder).
 5. **Stem en geluid**: stemmen inspreken (of AI-stem), plus geluiden van de echte boerderij. Echte koeiengeloei is een mooi detail.
 6. **Monteren**: met ondertitels, vaste openings- en eindtune, en een eindkaart "Bezoek de boerderij".
 7. **Controle** met de checklist hieronder, daarna inplannen.
@@ -34,6 +35,14 @@ Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzie
 - **Stem**: eigen stem (het leukst en echtst), of een AI-stem met vaste instelling.
 - **Montage**: CapCut of DaVinci Resolve.
 - **Opslag**: één gedeelde map met per aflevering de beelden. Hier in GitHub alleen de afspraken, scripts en shotlijsten (geen grote videobestanden).
+
+## Credits besparen: eerst 480p, dan pas hoge kwaliteit
+- **Alle proefvideo's maken we in 480p.** Dat kost veel minder credits, en het is genoeg om beweging, compositie en verhaal te beoordelen.
+- Pas als een shot **goedgekeurd** is, maken we de definitieve versie in **1080p** (of 720p als 1080p te duur is of geen verschil maakt).
+- **Let op:** een AI-video opnieuw maken in een hogere resolutie geeft vaak een net **iets andere** video, ook met dezelfde prompt en hetzelfde startbeeld. Daarom:
+  - Noteer bij een goedgekeurd shot altijd het startbeeld, de prompt, het model en (als de tool die geeft) de *seed*.
+  - Lijkt de nieuwe versie te veel af te wijken, dan kunnen we de goedgekeurde 480p-versie ook **opschalen** (upscale) naar 1080p.
+- Stilstaande startbeelden zijn goedkoop: maak die gerust meteen in hoge kwaliteit, want ze bepalen hoe het shot eruitziet.
 
 ## Checklist voor publicatie
 - [ ] Zien alle personages eruit zoals op hun kaart?

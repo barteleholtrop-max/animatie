@@ -17,10 +17,10 @@
 | 52–60 s | Afsluiter + "Kom het echt bekijken" | eindtune |
 
 ## Shotlijst
-| # | Duur | Shot | Prompt / notitie | Klaar |
-|---|---|---|---|---|
-| 1 | 3 s | | | [ ] |
-| 2 | 4 s | | | [ ] |
+| # | Duur | Shot | Prompt / notitie | Model + seed | 480p goed? | Definitief (720/1080p) |
+|---|---|---|---|---|---|---|
+| 1 | 3 s | | | | [ ] | [ ] |
+| 2 | 4 s | | | | [ ] | [ ] |
 
 ## Posttekst
 - Tekst:
