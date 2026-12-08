@@ -6,6 +6,16 @@ Eén keer per maand gebruiken we dit om `05-promptvragen.md` en `03-productie.md
 ## Lessen
 | Datum | Video | Les | Gevolg (wat passen we aan?) |
 |---|---|---|---|
+| 2026-12-08 | Cursus les 3 (UGC-skill) | Videoprompt in 5 blokken: wereld/camera, personage (vast volgens referentie), beats met tijden (HOOK 0–2 s), afsluiter, stijl-voettekst | Overnemen in de promptformule voor video |
+| 2026-12-08 | Cursus les 3 (UGC-skill) | Personage, plek en product als **aparte** referenties meegeven, niet eerst samenvoegen tot één beeld | Werkwijze met Elements |
+| 2026-12-08 | Cursus les 3 (UGC-skill) | 15 sec video ≈ 4–6 korte zinnen. Bij elke zin aangeven hoe die gezegd wordt; één nadrukwoord per zin | Script-regel |
+| 2026-12-08 | Cursus les 3 (UGC-skill) | Altijd "knippert natuurlijk" toevoegen (anders een starende blik) en "geen tweede telefoon in beeld" bij vlog-shots | Vaste zinnen voor "Bart vlogt" |
+| 2026-12-08 | Cursus les 3 (UGC-skill) | Bij een correctie alleen het genoemde aanpassen, de rest letterlijk laten staan, en steeds de volledige prompt opnieuw gebruiken | Past bij "karakters veranderen niet" |
+| 2026-12-08 | Cursus CINEIMAGE (Soul) | Bij een beeld van een plek: indeling van links → midden → rechts, en voor → midden → achter beschrijven | Handig voor vaste decors (erf, stal, weide) |
+| 2026-12-08 | Cursus CINEIMAGE (Soul) | Altijd camerapositie, brandpuntsafstand (bv. 35 mm) en "geen vervorming" noemen | Shotvraag "camera" uitbreiden |
+| 2026-12-08 | Cursus CINEIMAGE (Soul) | Precies één hoofdstijl per beeld; zichtbare tekst letterlijk opgeven (bv. oormerk "824") | Vaste stijlzin + oormerk Eke |
+| 2026-12-08 | Cursus CINEIMAGE (Soul) | Decorbeelden zonder personages: expliciet "geen mensen of figuren" zeggen | Voor lege decorbeelden |
+| 2026-12-08 | Cursus (beide skills) | Beide zijn gemaakt voor **realistische** beelden (huid, telefoonkwaliteit, fotorealisme). Voor ons vervangen door klei-zinnen | Eigen klei-versie maken |
 | 2026-12-08 | (cursus) | Soul Cinema (Higgsfield) is goed voor bioscoopachtige foto's | Als optie opgenomen in `03-productie.md`; nog testen met klei-look |
 | 2026-12-08 | (cursus) | Proefvideo's in 480p besparen veel credits | Vastgelegd in `03-productie.md` |
 
