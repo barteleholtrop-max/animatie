@@ -59,6 +59,9 @@ Bij dieren: "head to knees" en "waist-up" werken slecht. Gebruik voor Eke liever
 - **Arc**: laat het personage stilstaan. Juist hierbij kan de AI de achterkant of de zijkant verzinnen, dus het charactersheet (voor- en achterkant) altijd meegeven.
 - **Klei-gevoel**: veel **stille** shots en rustige bewegingen. Te veel snelle bewegingen voelen niet als stop-motion.
 
+## Compositie
+Gebruik de **regel van derden** (zie `02-stijlgids.md`): personage op een derdelijn, ogen op de bovenste lijn, ruimte in de kijkrichting.
+
 ## Vaste reeks van drie shots
 Een simpele en sterke volgorde voor elke scène:
 1. **Wijd**: laat het personage en de plek zien.

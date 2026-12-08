@@ -12,7 +12,29 @@ _Vastleggen na de eerste personagekaarten. Voorstel:_
 - Elk personage heeft één **eigen kleur** die altijd terugkomt (bv. het petje van Bart).
 
 ## Beeld
-- Formaat: **9:16 staand, 1080×1920**. Belangrijke dingen in het midden houden (platforms leggen er knoppen en tekst overheen).
+- Formaat: **9:16 staand, 1080×1920**. Platforms leggen er knoppen en tekst overheen: houd de **rechterrand** (knoppen) en de **onderste ± 20%** (tekst, ondertitels) vrij van belangrijke dingen.
+
+## Compositie: regel van derden
+Verdeel het beeld met twee horizontale en twee verticale lijnen in **negen gelijke vakken**. Belangrijke dingen zet je **op de lijnen of op de kruispunten**, niet precies in het midden. Dat oogt natuurlijker en meer als film.
+
+```
+ +-----+-----+-----+
+ |     |     |     |
+ +-----X-----X-----+   <- bovenste lijn: hier staan de ogen
+ |     |     |     |
+ +-----X-----X-----+   <- onderste lijn: hier ligt vaak de horizon
+ |     |     |     |
+ +-----+-----+-----+
+```
+
+- **Personage op de linker- of rechterlijn.** In staand 9:16 liefst op de **linkerlijn**, want rechts zitten de knoppen van TikTok en Instagram.
+- **Ogen op de bovenste lijn**, bij medium shots en close-ups.
+- **Kijkruimte**: kijkt of loopt een personage naar rechts, dan staat het **links** in beeld, met de lege ruimte vóór zich. Zo voelt het niet ingesloten.
+- **Horizon op de onderste of bovenste lijn**, nooit precies door het midden. Onderste lijn = veel lucht (ruim, rustig). Bovenste lijn = veel wei en erf (dichtbij de grond, de wereld van de dieren).
+- **Onscherpe voorgrond aan de andere kant** dan het personage. Dat geeft balans en diepte.
+- **In het midden mag het ook**, maar alleen bewust: bij "Bart vlogt" (recht in de camera), of als iets groots, belangrijks of grappigs pal frontaal moet staan.
+
+Promptzin: *Rule of thirds composition: subject placed on the left vertical third line, eyes on the upper third line, horizon on the lower third line, open space in the direction the subject is looking.*
 - Camera: vooral rustige shots op ooghoogte van de dieren. Weinig snelle bewegingen; dat valt op in de klei-stijl.
 - **Cinematisch: wijds gevoel met blur en bokeh.** Het beeld moet voelen als een bioscoopfilm in een miniatuurwereld:
   - **Wijds gevoel**: de camera staat **laag** (op ooghoogte van de dieren) met een **groothoek-gevoel** (± 24–28 mm). Dan voelt het erf groot, ook in een staand beeld. Begin elke scène met één **wijd openingsshot** waarin je de plek ziet, daarna dichterbij.
