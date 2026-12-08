@@ -11,6 +11,7 @@
 | 2026-12-08 | Vaste stijl-prompt aangevuld: wijds, cinematisch gevoel met blur en bokeh |
 | 2026-12-08 | Compositie volgens de regel van derden; personage liefst op de linkerlijn (rechts zitten de knoppen van de platforms) |
 | 2026-12-08 | Charactersheet = 3 afbeeldingen: voorkant, achterkant, close-up van het gezicht licht gedraaid. Geen extra gezichten of uitdrukkingen |
+| 2026-12-08 | We werken met **Higgsfield** (Cinema Studio, Seedance 2.5, Elements, 3D Jutsu). OpenArt blijft alleen ter vergelijking; hun 3D-studio is mooi en houden we in de gaten |
 | 2026-12-08 | Proefvideo's altijd in 480p; pas na goedkeuring de definitieve versie in 1080p (of 720p) |
 
 ## Open vragen
@@ -23,7 +24,6 @@
 - [ ] Praten de dieren met de mensen, of alleen met elkaar?
 - [ ] Stemmen: elke keer zelf inspreken, stemkloon of een mix? (zie `06-stemmen.md`, voorstel: mix)
 - [ ] Wie of wat wordt de stem van Eke 824?
-- [ ] Welke AI-videotool gebruiken we? (eerst een proefaflevering maken met 1–2 tools)
 - [ ] Wordt "Bart vlogt" (UGC-stijl) een vast format? Eerst één proefvideo in 480p (zie `01-serie-bijbel.md`, Filmopties)
 - [ ] Cinema Studio 4.0 (met AI-director) testen: blijft de klei-look, en blijven de personages gelijk? Daarna de vaste camera-instellingen invullen in `02-stijlgids.md`
 - [ ] Personages vastleggen met Higgsfield Elements of met Soul 2.0 / Soul ID? (zie `03-productie.md`, voorstel: Elements, Soul ID alleen testen)
