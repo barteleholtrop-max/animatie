@@ -15,7 +15,7 @@ De echte poppetjes kunnen later een fotoplek of vitrine op de boerderij worden: 
 ## Het grootste risico: consistentie
 Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzien. Daarvoor:
 1. **Personagekaart** per figuur (zie `personages/`), met een vaste beschrijving en vaste referentiebeelden.
-2. **Charactersheet**: per personage één beeld met **voorkant, achterkant en één close-up van het gezicht**. Niet meer: meerdere gezichten of uitdrukkingen kunnen een conflict geven (één duidelijke identiteit). Altijd dit sheet meegeven aan de AI.
+2. **Charactersheet**: per personage precies **3 afbeeldingen: voorkant, achterkant en een close-up van het gezicht, licht gedraaid**. Niet meer: meerdere gezichten of uitdrukkingen kunnen een conflict geven (één duidelijke identiteit). Altijd dit sheet meegeven aan de AI.
 3. **Vaste stijl-prompt** (zie `02-stijlgids.md`).
 4. **Stemmen vastleggen**: steeds dezelfde (eigen of AI-)stem per personage.
 5. Liever **veel korte shots (3–5 sec)** dan lange shots: daarin verandert minder.
@@ -24,10 +24,10 @@ Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzie
 Het gezicht kan veranderen tussen wijde shots en close-ups. In een **wijd shot** is het gezicht klein, dus de AI heeft weinig pixels en gaat zelf invullen. In een **close-up** moet hij veel detail verzinnen. Zo voorkom je dat:
 - **Simpele klei-gezichten.** Hoe eenvoudiger het gezicht (ronde ogen, simpele neus, weinig details), hoe minder er kan veranderen. Dit is een groot voordeel van de klei-stijl.
 - **Herkenning van ver.** Elk personage heeft kenmerken die je ook van ver ziet: silhouet, eigen kleur, petje of kleding, het gele oormerk "824" van Eke. In wijde shots herken je het personage daaraan, niet aan het gezicht.
-- **Close-ups altijd met de gezicht-close-up van het charactersheet.** Die geef je bij elk close-upshot extra mee als referentie.
+- **Close-ups altijd met de gezichtsafbeelding (afbeelding 3) van het charactersheet.** Die geef je bij elk close-upshot extra mee als referentie.
 - **Niet in één shot van wijd naar close inzoomen.** Tijdens zo'n zoom bedenkt de AI het gezicht onderweg opnieuw. Maak er liever twee shots van: een wijd shot en een **knip** naar de close-up.
 - **Startbeelden eerst controleren.** Klopt het gezicht in het startbeeld van een close-up niet, verbeter dat beeld dan eerst (beeld bewerken). Pas daarna laat je het bewegen. Dat is goedkoper dan de video opnieuw maken.
-- **Vergelijken.** Leg bij elke aflevering de close-ups naast de gezicht-close-up van het charactersheet. Wijkt het af, dan keur je het af.
+- **Vergelijken.** Leg bij elke aflevering de close-ups naast de gezichtsafbeelding (afbeelding 3) van het charactersheet. Wijkt het af, dan keur je het af.
 
 ## Werkwijze per aflevering (± 3–5 uur)
 1. **Idee kiezen** uit `afleveringen/ideeen.md`.

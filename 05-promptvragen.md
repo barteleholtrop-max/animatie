@@ -62,7 +62,7 @@ Voorbeeld (Engels, zo begrijpt de AI het meestal het best):
 ## Vaste regels
 - **Eén handeling per shot.** Twee dingen tegelijk gaat vaak mis.
 - Personagebeschrijving **altijd letterlijk kopiëren** van de kaart. Niet zelf anders opschrijven (karakters veranderen niet!).
-- Altijd ook het **charactersheet** van de personages meegeven. Bij een close-up de gezicht-close-up extra benadrukken.
+- Altijd ook het **charactersheet** van de personages meegeven. Bij een close-up de gezichtsafbeelding (afbeelding 3) extra benadrukken.
 - Van wijd naar close-up? Twee shots met een knip, niet inzoomen.
 - Eerst testen in **480p**, pas na goedkeuring in 720/1080p.
 - Werkt een prompt goed? Bewaar hem in het afleveringsbestand, met het model en de seed.

@@ -26,6 +26,7 @@ Eén keer per maand gebruiken we dit om `05-promptvragen.md` en `03-productie.md
 | 2026-12-08 | (Bart) | Regel van derden om het beeld in te delen | Stijlgids, shotvragen en camera-spiekbrief |
 | 2026-12-08 | Cursus les 5 (Camera) | Eerst shotgrootte, dan hoek, dan beweging; bij een test één camerakeuze tegelijk veranderen; vaste reeks wijd → medium → close-up | Spiekbrief `07-camera.md` |
 | 2026-12-08 | Cursus les 4 | Het gezicht kan veranderen tussen wijde shots en close-ups | Aanpak in `03-productie.md`: simpele gezichten, herkenning van ver, knippen in plaats van inzoomen |
+| 2026-12-08 | (Bart) | Charactersheet als 3 losse afbeeldingen; het gezicht licht gedraaid in plaats van recht van voren | Alle personagekaarten, `03-productie.md`, promptbox |
 | 2026-12-08 | Cursus les 4 (Create and Edit Assets) | "One clear identity": een charactersheet heeft voorkant, achterkant en één gezicht. Meer gezichten of uitdrukkingen geven een conflict | Personagekaarten en `03-productie.md` aangepast |
 | 2026-12-08 | (Bart) | Cinema Studio heeft een AI-director; je kunt er camera, lens, diafragma, licht en genre kiezen | Vaste camera-instellingen in de stijlgids (na test) |
 | 2026-12-08 | (uitgezocht) | Seedance 2.5 kan een 480p-concept later afmaken in hoge resolutie, zonder dat de video verandert | In `03-productie.md` |

@@ -31,12 +31,14 @@
 - Foto (bijgesneden, alleen Theunis) staat in Higgsfield als media `eb07caa7-…`
 
 ## Charactersheet (één duidelijke identiteit)
-Eén beeld met precies drie delen: voorkant, achterkant, één close-up van het gezicht. Neutrale houding, grijze achtergrond.
+Precies **3 afbeeldingen**: (1) voorkant, heel lichaam; (2) achterkant, heel lichaam; (3) close-up van het gezicht, licht gedraaid (± 15–30°). Neutrale houding, grijze achtergrond. Zie `personages/README.md`.
 
 | Take | Model | Resultaat | Oordeel |
 |---|---|---|---|
 | 1 | Soul 2.0 (2K, 16:9) | Realistisch beeld; prompt werd door het model vervangen | Afgekeurd ("niet goed") |
 
-- Charactersheet (klei-versie): _bestand/link_
+- Afbeelding 1, voorkant: _bestand/link_
+- Afbeelding 2, achterkant: _bestand/link_
+- Afbeelding 3, gezicht licht gedraaid: _bestand/link_
 - Higgsfield-element: _@naam en ID_
 - Goedgekeurd op: _datum_

@@ -26,14 +26,16 @@
 **Concept**: nog niet vastgezet. Zie `personages/README.md`.
 
 ## Charactersheet (één duidelijke identiteit)
-Eén beeld met precies **drie delen**, en niet meer:
-1. **Voorkant**, heel lichaam
-2. **Achterkant**, heel lichaam
-3. **Eén close-up van het gezicht** (de kop)
+Het charactersheet bestaat uit precies **3 afbeeldingen**, en niet meer:
+1. **Voorkant**: heel lichaam, recht van voren
+2. **Achterkant**: heel lichaam, recht van achteren
+3. **Gezicht, licht gedraaid**: close-up van het gezicht, een klein beetje (± 15–30°) naar opzij gedraaid, zodat de vorm van neus, wangen en haar goed te zien is
 
-Neutrale houding, neutrale gezichtsuitdrukking, effen grijze achtergrond, gelijk licht.
-**Geen** extra gezichten, uitdrukkingen of hoeken op het sheet: meerdere gezichten kunnen voor de AI aanvoelen als verschillende personages en een **conflict** geven. Emoties maken we in de prompt van het shot.
+Neutrale houding, neutrale gezichtsuitdrukking, effen grijze achtergrond, gelijk licht. Alle drie in dezelfde stijl en met dezelfde kleuren.
+**Geen** extra gezichten, uitdrukkingen of hoeken: meerdere gezichten kunnen voor de AI aanvoelen als verschillende personages en een **conflict** geven. Emoties maken we in de prompt van het shot.
 
-- Charactersheet (klei-versie): _bestand/link_
+- Afbeelding 1, voorkant: _bestand/link_
+- Afbeelding 2, achterkant: _bestand/link_
+- Afbeelding 3, gezicht licht gedraaid: _bestand/link_
 - Higgsfield-element: _@naam en ID_
 - Goedgekeurd op: _datum_

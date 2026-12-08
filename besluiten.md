@@ -10,7 +10,7 @@
 | 2026-12-08 | Vaste stijl-prompt aangevuld: onscherp element op de voorgrond voor meer diepte |
 | 2026-12-08 | Vaste stijl-prompt aangevuld: wijds, cinematisch gevoel met blur en bokeh |
 | 2026-12-08 | Compositie volgens de regel van derden; personage liefst op de linkerlijn (rechts zitten de knoppen van de platforms) |
-| 2026-12-08 | Charactersheet = voorkant + achterkant + één close-up van het gezicht. Geen extra gezichten of uitdrukkingen |
+| 2026-12-08 | Charactersheet = 3 afbeeldingen: voorkant, achterkant, close-up van het gezicht licht gedraaid. Geen extra gezichten of uitdrukkingen |
 | 2026-12-08 | Proefvideo's altijd in 480p; pas na goedkeuring de definitieve versie in 1080p (of 720p) |
 
 ## Open vragen

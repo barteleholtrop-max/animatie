@@ -212,8 +212,8 @@ function build(){
  const W=[];
  if(kind==="video"&&$("res").value!=="480p")W.push("Eerst in 480p testen; pas na goedkeuring in 720p of 1080p.");
  if(kind==="video"&&move[0]==="pushin"&&["cu","ecu"].includes(size[0]))W.push("Inzoomen naar een close-up: het gezicht kan veranderen. Liever een knip van wijd naar close.");
- if(kind==="video"&&move[0]==="arc")W.push("Boog: laat het personage stilstaan en geef het charactersheet (voor- en achterkant) mee.");
- if(["cu","ecu","mcu"].includes(size[0])&&who.length)W.push("Close-up: geef de gezichts-close-up van het charactersheet extra mee.");
+ if(kind==="video"&&move[0]==="arc")W.push("Boog: laat het personage stilstaan en geef afbeelding 1 en 2 van het charactersheet (voor- en achterkant) mee.");
+ if(["cu","ecu","mcu"].includes(size[0])&&who.length)W.push("Close-up: geef afbeelding 3 van het charactersheet (gezicht, licht gedraaid) extra mee.");
  if(["ews","ws"].includes(size[0])&&who.length)W.push("Wijd shot: herkenning via silhouet, kleur en kenmerk (oormerk, krullen, trui).");
  if(who.length>1&&!useEl)W.push("Meerdere personages: @elementen werken betrouwbaarder dan beschrijvingen.");
  if(who.some(c=>c.id==="bart"||c.id==="rianne"))W.push("Bart en Rianne hebben nog geen vastgezet charactersheet.");
