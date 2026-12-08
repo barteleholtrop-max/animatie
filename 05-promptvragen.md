@@ -43,10 +43,10 @@ Elke wijziging noteren we onderaan in de "Versiegeschiedenis".
 | ⭐ **Welke emotie** heeft het gezicht? | Nieuwsgierig, ogen wijd open |
 | **Waar** staat ze, en wat zie je op de achtergrond? | In de deuropening, wei met zon op de achtergrond |
 | **Wanneer**: licht en weer? | Vroege ochtend, zacht goudkleurig licht |
-| ⭐ **Camera**: hoe dichtbij en vanuit welke hoek? Wijd of close-up? | Close-up, ooghoogte van de koe |
+| ⭐ **Camera**: welke shotgrootte en welke hoek? (zie `07-camera.md`) | Close-up, ooghoogte van de koe |
 | ⭐ **Bokeh**: welke lichtjes glinsteren onscherp in de achtergrond? | Dauw in de zon, lampjes in de stal |
 | ⭐ **Onscherpe voorgrond**: wat staat er onscherp vooraan, en aan welke kant? | Grashalmen links onderin |
-| **Camerabeweging**? | Langzaam naar achteren (dolly out) |
+| **Camerabeweging**? Richting, tempo, wat blijft stil, en hoe ziet het eindbeeld eruit? (zie `07-camera.md`) | Langzaam naar achteren (dolly out), eindigt wijd met de wei |
 | **Geluid** in dit shot? | Krakende deur, vogels |
 | **Wat mag NIET** gebeuren? | Geen extra koeien, geen tekst in beeld |
 
@@ -71,4 +71,5 @@ Voorbeeld (Engels, zo begrijpt de AI het meestal het best):
 |---|---|---|
 | 2026-12-08 | 1.0 | Eerste vragenlijst, niveau Beginner |
 | 2026-12-08 | 1.1 | Shotvraag "onscherpe voorgrond" toegevoegd |
+| 2026-12-08 | 1.3 | Cameravragen verwijzen naar de spiekbrief `07-camera.md` |
 | 2026-12-08 | 1.2 | Shotvraag "bokeh" toegevoegd; stijl-prompt: wijds, cinematisch gevoel |

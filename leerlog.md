@@ -18,6 +18,7 @@ Eén keer per maand gebruiken we dit om `05-promptvragen.md` en `03-productie.md
 | 2026-12-08 | Cursus CINEIMAGE (Soul) | Decorbeelden zonder personages: expliciet "geen mensen of figuren" zeggen | Voor lege decorbeelden |
 | 2026-12-08 | Cursus (beide skills) | Beide zijn gemaakt voor **realistische** beelden (huid, telefoonkwaliteit, fotorealisme). Voor ons vervangen door klei-zinnen | Eigen klei-versie maken |
 | 2026-12-08 | (cursus) | Soul Cinema (Higgsfield) is goed voor bioscoopachtige foto's | Als optie opgenomen in `03-productie.md`; nog testen met klei-look |
+| 2026-12-08 | Cursus les 5 (Camera) | Eerst shotgrootte, dan hoek, dan beweging; bij een test één camerakeuze tegelijk veranderen; vaste reeks wijd → medium → close-up | Spiekbrief `07-camera.md` |
 | 2026-12-08 | Cursus les 4 | Het gezicht kan veranderen tussen wijde shots en close-ups | Aanpak in `03-productie.md`: simpele gezichten, herkenning van ver, knippen in plaats van inzoomen |
 | 2026-12-08 | Cursus les 4 (Create and Edit Assets) | "One clear identity": een charactersheet heeft voorkant, achterkant en één gezicht. Meer gezichten of uitdrukkingen geven een conflict | Personagekaarten en `03-productie.md` aangepast |
 | 2026-12-08 | (Bart) | Cinema Studio heeft een AI-director; je kunt er camera, lens, diafragma, licht en genre kiezen | Vaste camera-instellingen in de stijlgids (na test) |
