@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promptbox klei-serie</title>
+<meta name="claude:search" content="Een promptbouwer voor een kleianimatieserie op een boerderij. Je kiest personages, plek, seizoen, actie, shotgrootte, camerahoek, beweging en compositie, en de pagina schrijft live een Engelse prompt voor beeld- of videogeneratie met een vaste stijlzin. Met kopieerknop, waarschuwingen en een vaste projectprompt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday werkgereedschap, vriendelijk maar precies
+   IDEA een klapbord van een kleistudio: links de instellingen, rechts het "slate" met de prompt
+   PICTURE de live prompt zelf, groot op een donkergroen bord, met waarschuwingen eronder
+   COLOUR wit/donker, weidegroen als hoofdkleur, karamel (Jersey) als accent, bordeaux voor waarschuwingen
+   TYPE Fredoka (rond, kleiachtig) + Nunito Sans
+   LAYOUT laptop: formulier links, bord rechts en sticky; telefoon: titel, bord, formulier */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1a10);--ink:light-dark(#14221a,#e8f0ea);--soft:light-dark(#5a6b60,#9fb3a5);--line:light-dark(#d9e4dc,#25392b);--field:light-dark(#f4f8f5,#132619);--green:#2f7d3a;--board:light-dark(#1f4d2a,#163d20);--caramel:#d18a3c;--wine:#8e2f45}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(30px,4.4vw,44px);text-wrap:balance}
+h2{font-size:22px;margin-bottom:10px}
+.top{background:var(--green);color:#fff;padding:22px max(5vw,16px) 18px}
+.top p{margin:6px 0 0;max-width:70ch;color:#e3f2e6}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;max-width:1240px;margin:0 auto;padding:24px max(5vw,16px) 48px}
+form{display:grid;gap:18px}
+fieldset{border:1px solid var(--line);border-radius:14px;padding:14px 16px 16px;margin:0;background:var(--field)}
+legend{font-family:Fredoka,sans-serif;font-weight:600;font-size:18px;padding:0 6px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px}
+label{display:grid;gap:4px;font-weight:600;font-size:14px}
+select,input[type=text],textarea{font:16px "Nunito Sans",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+textarea{min-height:70px;resize:vertical}
+select:focus,input:focus,textarea:focus,button:focus-visible{outline:3px solid var(--caramel);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);cursor:pointer;font-weight:600}
+.chip input{width:18px;height:18px;accent-color:var(--green);margin:0}
+.chip:has(input:checked){border-color:var(--green);background:color-mix(in srgb,var(--green) 14%,var(--bg))}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg label{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer}
+.seg input{accent-color:var(--green)}
+.seg label:has(input:checked){border-color:var(--green);background:color-mix(in srgb,var(--green) 14%,var(--bg))}
+.hint{font-size:13px;color:var(--soft);font-weight:400}
+.side{position:sticky;top:16px;align-self:start;display:grid;gap:16px}
+.board{background:var(--board);color:#f1f7f2;border-radius:18px;padding:18px 18px 16px;box-shadow:0 2px 0 #0003}
+.slate{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.slate h2{color:#fff;margin:0}
+.stripes{height:14px;border-radius:6px;margin-bottom:14px;background:repeating-linear-gradient(-45deg,#f1f7f2 0 14px,#14221a 14px 28px)}
+pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 "Nunito Sans",sans-serif;background:#0b2412;border-radius:12px;padding:14px;max-height:52vh;overflow:auto}
+.btn{font:700 16px "Nunito Sans",sans-serif;min-height:44px;padding:10px 18px;border-radius:10px;border:0;cursor:pointer;background:var(--caramel);color:#1d1205}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:#cfe3d4;margin-top:10px}
+.warn{border-left:4px solid var(--wine);background:color-mix(in srgb,var(--wine) 10%,var(--bg));border-radius:10px;padding:10px 14px}
+.warn ul{margin:6px 0 0;padding-left:18px}
+.ok{border-left-color:var(--green);background:color-mix(in srgb,var(--green) 10%,var(--bg))}
+details{border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+summary{cursor:pointer;font-family:Fredoka,sans-serif;font-weight:600;font-size:18px;min-height:32px}
+details pre{background:var(--field);color:var(--ink);margin-top:10px}
+.sample{font-size:13px;color:var(--soft)}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.side{position:static;order:-1}pre{max-height:none}}
+@media(prefers-reduced-motion:no-preference){.board.flash{animation:f .35s ease-out}@keyframes f{from{transform:translateY(-3px)}to{transform:none}}}
+</style>
+</head>
+<body>
+<header class="top">
+<h1>Promptbox klei-serie</h1>
+<p>Kies wie, waar en hoe. De prompt houdt zich vanzelf aan de afspraken: vaste stijlzin, vaste personages, regel van derden, onscherpe voorgrond en bokeh.</p>
+</header>
+
+<main class="wrap">
+<form id="f" autocomplete="off">
+<p class="sample">Voorbeeld ingevuld: Eke 824 bij de staldeur. Pas alles aan; je keuzes worden onthouden in deze browser.</p>
+
+<fieldset><legend>Wat maak je?</legend>
+<div class="seg" id="kind">
+<label><input type="radio" name="kind" value="still"> Startbeeld</label>
+<label><input type="radio" name="kind" value="video" checked> Video-shot</label>
+<label><input type="radio" name="kind" value="decor"> Leeg decor</label>
+</div>
+<div class="row" style="margin-top:12px">
+<label for="res">Resolutie<select id="res"><option value="480p">480p (proef)</option><option value="720p">720p</option><option value="1080p">1080p</option></select></label>
+<label for="dur">Duur shot<select id="dur"><option>3</option><option>4</option><option selected>5</option><option>8</option></select></label>
+<label for="els">Personages als<select id="els"><option value="el">@elementen</option><option value="txt">volledige beschrijving</option></select></label>
+</div>
+</fieldset>
+
+<fieldset><legend>Wie?</legend>
+<div class="chips" id="who"></div>
+<p class="hint">Bart en Rianne zijn nog concept: hun uiterlijk komt van het charactersheet.</p>
+</fieldset>
+
+<fieldset><legend>Waar en wanneer?</legend>
+<div class="row">
+<label for="place">Plek<select id="place"></select></label>
+<label for="season">Seizoen<select id="season"><option value="early spring">Lente</option><option value="summer">Zomer</option><option value="autumn">Herfst</option><option value="winter">Winter</option></select></label>
+<label for="time">Moment<select id="time"><option value="early morning">Vroege ochtend</option><option value="midday">Middag</option><option value="golden hour in the late afternoon">Gouden uur</option><option value="dusk">Schemering</option></select></label>
+<label for="weather">Weer<select id="weather"><option value="with morning dew">Dauw</option><option value="sunny">Zonnig</option><option value="overcast and soft">Bewolkt</option><option value="light rain">Lichte regen</option><option value="light snow">Sneeuw</option></select></label>
+</div>
+</fieldset>
+
+<fieldset><legend>Wat gebeurt er?</legend>
+<label for="act">Eén handeling (Engels of Nederlands)<textarea id="act">pushes the barn door open with her nose</textarea></label>
+<div class="row" style="margin-top:12px">
+<label for="emo">Emotie<select id="emo"><option value="curious, eyes wide open">Nieuwsgierig</option><option value="happy, big smile">Blij</option><option value="surprised">Verbaasd</option><option value="stubborn and determined">Eigenwijs</option><option value="sleepy">Slaperig</option><option value="worried">Bezorgd</option><option value="proud">Trots</option></select></label>
+<label for="look">Kijkt naar<select id="look"><option value="right">Rechts</option><option value="left">Links</option><option value="camera">De camera</option></select></label>
+</div>
+</fieldset>
+
+<fieldset><legend>Camera</legend>
+<div class="row">
+<label for="size">Shotgrootte<select id="size"></select></label>
+<label for="angle">Hoek<select id="angle"></select></label>
+<label for="move">Beweging<select id="move"></select></label>
+</div>
+</fieldset>
+
+<fieldset><legend>Compositie en diepte</legend>
+<div class="row">
+<label for="third">Personage op<select id="third"><option value="left">Linkerlijn</option><option value="right">Rechterlijn</option><option value="center">Midden (bewust)</option></select></label>
+<label for="fg">Onscherp vooraan<select id="fg"><option value="felt grass blades">Grashalmen</option><option value="a wooden fence post">Hekpaal</option><option value="loose straw">Stro</option><option value="a metal milk bucket">Emmer</option><option value="a few wildflowers">Bloemen</option><option value="">Niets</option></select></label>
+<label for="bokeh">Bokeh achter<select id="bokeh"><option value="morning dew sparkling">Dauwdruppels</option><option value="sunlight through leaves">Zon door bladeren</option><option value="warm barn lights">Lampjes in de stal</option><option value="sunlight glittering on water">Zon op water</option><option value="">Geen</option></select></label>
+</div>
+</fieldset>
+
+<fieldset><legend>Wat mag niet</legend>
+<div class="chips">
+<label class="chip"><input type="checkbox" id="noExtra" checked> Geen extra personages</label>
+<label class="chip"><input type="checkbox" id="noText" checked> Geen tekst in beeld</label>
+<label class="chip"><input type="checkbox" id="noReal" checked> Geen realisme</label>
+<label class="chip"><input type="checkbox" id="noAudio" checked> Geen gegenereerde stemmen</label>
+</div>
+</fieldset>
+<button type="button" class="btn ghost" id="reset" style="color:var(--ink)">Terug naar voorbeeld</button>
+</form>
+
+<aside class="side">
+<section class="board" id="board" aria-live="polite">
+<div class="slate"><h2>Prompt</h2><button type="button" class="btn" id="copy">Kopieer prompt</button></div>
+<div class="stripes" aria-hidden="true"></div>
+<pre id="out"></pre>
+<div class="meta"><span id="words"></span><span id="settings"></span></div>
+</section>
+<section class="warn" id="warn"></section>
+<details>
+<summary>Vaste projectprompt</summary>
+<p class="hint">Voor een vaste instructie- of projectbox in Higgsfield, OpenArt of een AI-director. Plak hem één keer per project.</p>
+<pre id="proj"></pre>
+<button type="button" class="btn" id="copyProj" style="margin-top:10px">Kopieer projectprompt</button>
+</details>
+</aside>
+</main>
+
+<script>
+{
+const STYLE="Stop-motion claymation, handmade plasticine figures with visible fingerprints, miniature farm set with felt grass and wooden barn, soft warm golden-hour lighting, cinematic wide-angle feel, shallow depth of field with a soft out-of-focus foreground element and creamy bokeh in the blurred background, vertical 9:16.";
+const CH=[
+ {id:"eke",name:"Eke 824",el:"@eke_824",she:"she",d:"Eke 824, a small Jersey cow made of plasticine: solid fawn caramel-brown coat, slightly darker brown on the head, shoulders and legs, big dark glossy eyes with long eyelashes, slightly dished face, black nose with a pale cream ring around the muzzle, yellow ear tag with the number \"824\" in her left ear, compact round body"},
+ {id:"theunis",name:"Theunis",el:"@theunis",she:"he",d:"Theunis, a small plasticine farm boy about 4 years old with big fluffy white-blond curls, light grey-blue eyes, rosy cheeks, a burgundy-red sweatshirt with a small brown bear-face patch, dark blue pinstriped trousers and dark rain boots"},
+ {id:"bart",name:"Boer Bart",el:"@bart",she:"he",d:"Farmer Bart, the plasticine farmer, exactly as in his character sheet"},
+ {id:"rianne",name:"Rianne",el:"@rianne",she:"she",d:"Rianne, the plasticine farmer's wife, exactly as in her character sheet"}];
+const PLACES=[["yard","Erf","the farmyard with a red-brown wooden barn and a cobbled path"],["barn","Stal","inside the cow barn with straw bedding and wooden stalls"],["door","Staldeur","the open barn door looking out onto a green meadow"],["meadow","Wei","a green meadow with a wooden fence and a single tree"],["hens","Kippenhok","beside a small wooden chicken coop with a ramp"]];
+const SIZES=[["ews","Extreem wijd","Extreme wide shot; keep the subject small within the surrounding environment."],["ws","Wijd","Wide shot; full figure with open space around them."],["fs","Ten voeten uit","Full-body shot; keep the head and feet inside the frame."],["ms","Medium","Medium shot; waist-up."],["mcu","Medium close-up","Medium close-up; head and shoulders."],["cu","Close-up","Close-up of the face; blurred background."],["ecu","Extreme close-up","Extreme close-up of the key detail; exclude the surrounding context."]];
+const ANGLES=[["eye","Ooghoogte","Eye-level camera; lens at the subject's eye height."],["low","Van onder","Low angle, camera looking up at the subject."],["high","Van boven","High angle, camera looking down at the subject."],["top","Recht van boven","Directly overhead; camera looking straight down."]];
+const MOVES=[["static","Stil","Locked-off camera; keep the composition fixed while the action unfolds."],["pushin","Dolly in","Slow push-in towards the subject; keep the subject in the same frame position."],["pullout","Dolly uit","Slow pull-out away from the subject, ending wider to reveal the surroundings."],["pan","Pan","Pan right at an even pace from a fixed position; keep the horizon level and settle on the new view."],["track","Meerijden","Track parallel to the moving subject at a matching pace; keep a steady distance and consistent framing."],["arc","Boog","Arc from a side view to a frontal view at a steady distance; the subject stays still."],["hand","Handheld","Restrained handheld drift; keep the subject clearly framed."]];
+const $=id=>document.getElementById(id);
+const opt=(a,sel)=>a.map(([v,t])=>`<option value="${v}"${v===sel?" selected":""}>${t}</option>`).join("");
+$("place").innerHTML=opt(PLACES,"door");$("size").innerHTML=opt(SIZES,"cu");$("angle").innerHTML=opt(ANGLES,"eye");$("move").innerHTML=opt(MOVES,"pullout");
+$("who").innerHTML=CH.map(c=>`<label class="chip"><input type="checkbox" id="w_${c.id}"${c.id==="eke"?" checked":""}> ${c.name}</label>`).join("");
+const KEY="promptbox-klei-v1";
+const fields=[...document.querySelectorAll("#f select,#f textarea,#f input")];
+const DEFAULTS={};fields.forEach(e=>DEFAULTS[e.id||e.name+e.value]=e.type==="checkbox"||e.type==="radio"?e.checked:e.value);
+const kid=e=>e.id||e.name+e.value;
+function save(){try{const s={};fields.forEach(e=>s[kid(e)]=e.type==="checkbox"||e.type==="radio"?e.checked:e.value);localStorage.setItem(KEY,JSON.stringify(s))}catch(x){}}
+function load(s){fields.forEach(e=>{if(!(kid(e) in s))return;if(e.type==="checkbox"||e.type==="radio")e.checked=s[kid(e)];else e.value=s[kid(e)]})}
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s)load(s)}catch(x){}
+const pick=(a,v)=>a.find(r=>r[0]===v)||a[0];
+function build(){
+ const kind=document.querySelector("input[name=kind]:checked").value;
+ const who=kind==="decor"?[]:CH.filter(c=>$("w_"+c.id).checked);
+ const useEl=$("els").value==="el";
+ const place=pick(PLACES,$("place").value)[2];
+ const size=pick(SIZES,$("size").value),angle=pick(ANGLES,$("angle").value),move=pick(MOVES,$("move").value);
+ const third=$("third").value,fg=$("fg").value,bokeh=$("bokeh").value,look=$("look").value;
+ const L=[STYLE];
+ if(who.length){
+  L.push(who.map(c=>useEl?`${c.el}: ${c.d.split(",")[0]}; keep appearance exactly as in the character reference.`:c.d+".").join(" "));
+  const subj=who.map(c=>useEl?c.el:c.name).join(" and ");
+  const act=$("act").value.trim()||"stands still";
+  L.push(`${subj} ${act}, ${$("emo").value}.`);
+ }
+ L.push(`Setting: ${place}, ${$("season").value}, ${$("time").value}, ${$("weather").value}.`);
+ L.push(size[2]+" "+angle[2]+(kind==="video"?" "+move[2]:""));
+ const side=third==="center"?"in the centre":`on the ${third} vertical third line`;
+ const opp=third==="left"?"right":third==="right"?"left":"lower";
+ let comp=who.length?`Rule of thirds: subject placed ${side}, eyes on the upper third line`+(look==="camera"?", looking into the camera.":`, open space to the ${look} in the direction ${who[0].she} is looking.`):"Rule of thirds: horizon on the lower third line, main structure on a vertical third line.";
+ if(fg)comp+=` Blurred ${fg} in the out-of-focus foreground on frame ${opp}.`;
+ if(bokeh)comp+=` Background soft and blurred with ${bokeh} as round bokeh.`;
+ L.push(comp);
+ const neg=[];
+ if(kind==="decor")neg.push("No people, animals, figures or silhouettes");
+ else if($("noExtra").checked)neg.push("no extra characters");
+ if($("noText").checked)neg.push("no text, letters or logos on screen except the ear tag number");
+ if($("noReal").checked)neg.push("keep the handmade claymation look, not photorealistic, do not change the characters' appearance");
+ if(kind==="video"&&$("noAudio").checked)neg.push("no generated voices or dialogue");
+ if(neg.length)L.push(neg.join("; ").replace(/^./,m=>m.toUpperCase())+".");
+ if(kind==="video")L.push(`Duration ${$("dur").value} seconds, smooth stop-motion feel.`);
+ const out=L.join("\n\n");
+ $("out").textContent=out;
+ $("words").textContent=out.split(/\s+/).length+" woorden";
+ $("settings").textContent=kind==="still"?"Beeld, 9:16":`Video ${$("dur").value} s, 9:16, ${$("res").value}`;
+ const W=[];
+ if(kind==="video"&&$("res").value!=="480p")W.push("Eerst in 480p testen; pas na goedkeuring in 720p of 1080p.");
+ if(kind==="video"&&move[0]==="pushin"&&["cu","ecu"].includes(size[0]))W.push("Inzoomen naar een close-up: het gezicht kan veranderen. Liever een knip van wijd naar close.");
+ if(kind==="video"&&move[0]==="arc")W.push("Boog: laat het personage stilstaan en geef het charactersheet (voor- en achterkant) mee.");
+ if(["cu","ecu","mcu"].includes(size[0])&&who.length)W.push("Close-up: geef de gezichts-close-up van het charactersheet extra mee.");
+ if(["ews","ws"].includes(size[0])&&who.length)W.push("Wijd shot: herkenning via silhouet, kleur en kenmerk (oormerk, krullen, trui).");
+ if(who.length>1&&!useEl)W.push("Meerdere personages: @elementen werken betrouwbaarder dan beschrijvingen.");
+ if(who.some(c=>c.id==="bart"||c.id==="rianne"))W.push("Bart en Rianne hebben nog geen vastgezet charactersheet.");
+ if(kind!=="decor"&&!who.length)W.push("Geen personage gekozen. Kies er een of kies Leeg decor.");
+ if(/ en |,| and /.test($("act").value))W.push("Eén handeling per shot: twee dingen tegelijk gaat vaak mis.");
+ if(third==="right")W.push("Rechts zitten de knoppen van TikTok en Instagram: houd het gezicht vrij.");
+ $("warn").className="warn"+(W.length?"":" ok");
+ $("warn").innerHTML=W.length?"<strong>Let op</strong><ul>"+W.map(w=>"<li>"+w.replace(/[&<>]/g,"")+"</li>").join("")+"</ul>":"<strong>Klopt met de afspraken.</strong> Eén handeling, juiste camera, eerst 480p.";
+ $("board").classList.remove("flash");void $("board").offsetWidth;$("board").classList.add("flash");
+ save();
+}
+$("proj").textContent=STYLE+"\n\nThis is a recurring claymation series set on a small farm. The characters never change: always keep each character exactly as in its character reference (face, colours, clothing, proportions). One action per shot. Characters are recognisable from afar by silhouette and colour. Keep the handmade plasticine look; never make it photorealistic. No extra characters, no text on screen. Vertical 9:16 with important content away from the right edge and the bottom fifth of the frame.";
+function copy(id,btn){const t=$(id).textContent,old=btn.textContent;const done=ok=>{btn.textContent=ok?"Gekopieerd":"Selecteer en kopieer zelf";setTimeout(()=>btn.textContent=old,1600)};try{navigator.clipboard.writeText(t).then(()=>done(true),()=>done(false))}catch(x){done(false)}}
+$("copy").addEventListener("click",e=>copy("out",e.currentTarget));
+$("copyProj").addEventListener("click",e=>copy("proj",e.currentTarget));
+$("reset").addEventListener("click",()=>{fields.forEach(e=>{const v=DEFAULTS[kid(e)];if(e.type==="checkbox"||e.type==="radio")e.checked=v;else e.value=v});build()});
+$("f").addEventListener("input",build);$("f").addEventListener("change",build);$("f").addEventListener("submit",e=>e.preventDefault());
+build();
+}
+</script>
+</body>
+</html>
