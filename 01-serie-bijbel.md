@@ -41,7 +41,7 @@ Af en toe (bijvoorbeeld 1× per maand) een **"Klei en echt"-aflevering**: dezelf
 ## Vaste regels
 - Dieren praten met elkaar, maar **de mensen verstaan ze niet** (of juist wél: kiezen en vastleggen in `besluiten.md`).
 - Niemand gaat echt dood of raakt ernstig gewond in beeld.
-- Elk personage blijft er altijd hetzelfde uitzien: zie de personagekaarten.
+- **Karakters veranderen niet.** Uiterlijk, stem en gedrag liggen vast op de personagekaart. Zie `personages/README.md`.
 - Seizoenen lopen gelijk met het echte jaar: in december ligt er (misschien) sneeuw, in mei zijn er kalfjes.
 
 ## Grote lijn over twee jaar

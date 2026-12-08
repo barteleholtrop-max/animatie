@@ -21,5 +21,8 @@
 ## Vaste prompt (Engels, voor de AI)
 > _Invullen zodra het uiterlijk vastligt._
 
+## Status
+**Concept**: nog niet vastgezet. Zie `personages/README.md`.
+
 ## Referentiebeelden
 _Nog te maken. Eerst een paar foto's van de echte Bart (voor, opzij) als basis voor het kleiontwerp._
