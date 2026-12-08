@@ -19,6 +19,12 @@ Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzie
 3. **Vaste stijl-prompt** (zie `02-stijlgids.md`).
 4. **Stemmen vastleggen**: steeds dezelfde (eigen of AI-)stem per personage.
 5. Liever **veel korte shots (3–5 sec)** dan lange shots: daarin verandert minder.
+6. **Decorsheet per vaste plek** (zie `decors/`): 3 beelden van de plek, als element meegeven in elke shot op die plek, plus de vaste decortekst in de prompt. Zo blijft de boerderij dezelfde.
+7. **Eén ding tegelijk veranderen tussen shots**: óf de hoek, óf de plek, óf het licht.
+8. **Frames doorgeven**: het laatste frame van een shot is het eerste frame (startbeeld) van de volgende shot.
+
+### Decor blijft niet hetzelfde
+AI heeft geen geheugen: elke shot verzint de achtergrond opnieuw. Daarom: decorsheet als referentie, vaste decortekst letterlijk in elke prompt, dezelfde licht-preset, lens en kleurpalet in Cinema Studio voor alle shots, rustige camera (geen orbit of draai), en de moeilijkste shot eerst testen. Alles staat in `decors/README.md`.
 
 ### Gezicht in wijde shots en close-ups
 Het gezicht kan veranderen tussen wijde shots en close-ups. In een **wijd shot** is het gezicht klein, dus de AI heeft weinig pixels en gaat zelf invullen. In een **close-up** moet hij veel detail verzinnen. Zo voorkom je dat:

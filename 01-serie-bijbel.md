@@ -46,9 +46,12 @@ Die zijn gemaakt voor productvideo's met realistische personen. **Testen of de k
 - De boerderij in klei is een herkenbare, versimpelde versie van het echte erf: dezelfde schuur, dezelfde weide, dezelfde boom.
 - Belangrijke plekken krijgen een vaste naam en een eigen beschrijving (zie hieronder). Zo kan de kijker ze later in het echt terugvinden.
 
+Elke vaste plek krijgt een decorkaart en een decorsheet in `decors/`.
+
 | Plek | Beschrijving | Echte foto's |
 |---|---|---|
-| _Erf_ | _in te vullen_ | _map/link_ |
+| Restaurant (schuur) | zie `decors/restaurant.md` | _map/link_ |
+| _Erf_ | zie `decors/erf.md` | _map/link_ |
 | _Stal_ | _in te vullen_ | |
 | _Weide_ | _in te vullen_ | |
 | _Kippenhok_ | _in te vullen_ | |

@@ -76,6 +76,7 @@ Daarna de vraag: **komt dezelfde fout terug in meerdere takes?**
 |---|---|
 | **Ja, en de fout zit al in de referentie** (bv. een vlek op Eke die niet hoort) | **Referentie verbeteren.** Pas het beeld aan voordat je het opnieuw gebruikt; extra woorden in de prompt wissen geen zichtbaar detail uit |
 | **Ja, en het verkeerde personage doet iets, een voorwerp ligt verkeerd of camerazinnen spreken elkaar tegen** | **Prompt verbeteren.** Noem wie het doet, zet de volgorde vast en zorg dat alle regels hetzelfde zeggen |
+| **Ja, en het decor verandert per shot** (schuur, hek of lampen anders) | **Decorsheet meegeven** (`decors/`) en de vaste decortekst letterlijk in de prompt. Zelfde licht-preset en lens in alle shots, één variabele tegelijk veranderen, laatste frame als startbeeld van de volgende shot |
 | **Nee, het was een losse fout** (of je wilt een andere opstelling) | **Nieuwe take maken.** Bewaar de oude en vergelijk de hele nieuwe clip |
 
 Controleer eerst de invoer voordat je credits uitgeeft aan een nieuwe poging.

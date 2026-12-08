@@ -20,6 +20,7 @@ Het bijzondere: je kijkt naar kleipoppetjes, en daarna kun je de echte boerderij
 | [`06-stemmen.md`](06-stemmen.md) | Wie spreekt wie in, zelf opnemen of stemkloon, opnametips |
 | [`promptbox/`](promptbox/index.html) | Promptbox: kies personages, plek, camera en compositie; de pagina schrijft de Engelse prompt volgens alle afspraken |
 | [`leerlog.md`](leerlog.md) | Wat we leren per video; maandelijks gebruikt om de werkwijze te verbeteren |
+| [`decors/`](decors/) | Eén kaart en decorsheet per vaste plek (restaurant, erf, stal, …). **Het decor verandert niet** |
 | [`personages/`](personages/) | Eén kaart per personage (uiterlijk, karakter, stem, vaste prompt). **Karakters veranderen niet** |
 | [`afleveringen/`](afleveringen/) | Ideeënlijst, sjabloon en één bestand per aflevering |
 | [`besluiten.md`](besluiten.md) | Wat we besloten hebben en wat nog open staat |
