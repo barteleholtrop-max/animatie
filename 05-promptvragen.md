@@ -44,6 +44,7 @@ Elke wijziging noteren we onderaan in de "Versiegeschiedenis".
 | **Waar** staat ze, en wat zie je op de achtergrond? | In de deuropening, wei met zon op de achtergrond |
 | **Wanneer**: licht en weer? | Vroege ochtend, zacht goudkleurig licht |
 | ⭐ **Camera**: hoe dichtbij en vanuit welke hoek? | Close-up, ooghoogte van de koe |
+| ⭐ **Bokeh**: welke lichtjes glinsteren onscherp in de achtergrond? | Dauw in de zon, lampjes in de stal |
 | ⭐ **Onscherpe voorgrond**: wat staat er onscherp vooraan, en aan welke kant? | Grashalmen links onderin |
 | **Camerabeweging**? | Langzaam naar achteren (dolly out) |
 | **Geluid** in dit shot? | Krakende deur, vogels |
@@ -55,7 +56,7 @@ Elke wijziging noteren we onderaan in de "Versiegeschiedenis".
 
 Voorbeeld (Engels, zo begrijpt de AI het meestal het best):
 
-> Stop-motion claymation, handmade plasticine figures with visible fingerprints, miniature farm set with felt grass and wooden barn, soft warm golden-hour lighting, shallow depth of field with a soft out-of-focus foreground element for depth, vertical 9:16. Eke 824, a small Jersey cow made of plasticine: [vaste beschrijving van de kaart]. She pushes the barn door open with her nose, curious with wide eyes. Blurred felt grass blades in the out-of-focus foreground on frame left. Behind her a sunny green meadow with morning dew. Early spring morning. Close-up at cow eye level, slow dolly out.
+> Stop-motion claymation, handmade plasticine figures with visible fingerprints, miniature farm set with felt grass and wooden barn, soft warm golden-hour lighting, cinematic wide-angle feel, shallow depth of field with a soft out-of-focus foreground element and creamy bokeh in the blurred background, vertical 9:16. Eke 824, a small Jersey cow made of plasticine: [vaste beschrijving van de kaart]. She pushes the barn door open with her nose, curious with wide eyes. Blurred felt grass blades in the out-of-focus foreground on frame left. Behind her a sunny green meadow, soft and blurred, with morning dew sparkling as round bokeh. Early spring morning. Close-up at cow eye level, slow dolly out.
 
 ## Vaste regels
 - **Eén handeling per shot.** Twee dingen tegelijk gaat vaak mis.
@@ -69,3 +70,4 @@ Voorbeeld (Engels, zo begrijpt de AI het meestal het best):
 |---|---|---|
 | 2026-12-08 | 1.0 | Eerste vragenlijst, niveau Beginner |
 | 2026-12-08 | 1.1 | Shotvraag "onscherpe voorgrond" toegevoegd |
+| 2026-12-08 | 1.2 | Shotvraag "bokeh" toegevoegd; stijl-prompt: wijds, cinematisch gevoel |

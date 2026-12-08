@@ -14,6 +14,11 @@ _Vastleggen na de eerste personagekaarten. Voorstel:_
 ## Beeld
 - Formaat: **9:16 staand, 1080×1920**. Belangrijke dingen in het midden houden (platforms leggen er knoppen en tekst overheen).
 - Camera: vooral rustige shots op ooghoogte van de dieren. Weinig snelle bewegingen; dat valt op in de klei-stijl.
+- **Cinematisch: wijds gevoel met blur en bokeh.** Het beeld moet voelen als een bioscoopfilm in een miniatuurwereld:
+  - **Wijds gevoel**: de camera staat **laag** (op ooghoogte van de dieren) met een **groothoek-gevoel** (± 24–28 mm). Dan voelt het erf groot, ook in een staand beeld. Begin elke scène met één **wijd openingsshot** waarin je de plek ziet, daarna dichterbij.
+  - **Blur**: alleen het personage (of het belangrijkste ding) is scherp. Voor- en achtergrond lopen zacht weg in onscherpte.
+  - **Bokeh**: de zachte, ronde lichtvlekjes in de onscherpe achtergrond. Geef ze een bron die op de boerderij past: zon door bladeren, dauwdruppels, lampjes in de stal, zonlicht op water.
+  - Niet overdrijven: het personage blijft altijd goed zichtbaar en herkenbaar, en de groothoek mag de figuren **niet vervormen**.
 - **Onscherpe voorgrond voor diepte**: in de meeste shots staat er iets **onscherps op de voorgrond**, zoals grashalmen, een hekpaal, stro, een emmer of een bloem. Dat geeft diepte en laat het extra op een echte miniatuurset lijken.
   - Zet het aan de **rand** van het beeld (links of rechts, of onderin), nooit voor het gezicht van een personage.
   - Maximaal ongeveer een kwart van het beeld.
@@ -24,6 +29,6 @@ _Vastleggen na de eerste personagekaarten. Voorstel:_
 ## Vaste stijl-prompt
 Elke beeld- of videoprompt begint met dezelfde stijlzin, zodat alles bij elkaar past:
 
-> Stop-motion claymation, handmade plasticine figures with visible fingerprints, miniature farm set with felt grass and wooden barn, soft warm golden-hour lighting, shallow depth of field with a soft out-of-focus foreground element for depth, vertical 9:16.
+> Stop-motion claymation, handmade plasticine figures with visible fingerprints, miniature farm set with felt grass and wooden barn, soft warm golden-hour lighting, cinematic wide-angle feel, shallow depth of field with a soft out-of-focus foreground element and creamy bokeh in the blurred background, vertical 9:16.
 
 Pas deze zin alleen samen aan, en noteer het in `besluiten.md`.
