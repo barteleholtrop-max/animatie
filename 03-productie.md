@@ -59,6 +59,33 @@ Het gezicht kan veranderen tussen wijde shots en close-ups. In een **wijd shot**
 - **Montage**: CapCut of DaVinci Resolve.
 - **Opslag**: één gedeelde map met per aflevering de beelden. Hier in GitHub alleen de afspraken, scripts en shotlijsten (geen grote videobestanden).
 
+## Budget (berekend op 2026-12-08)
+Kosten van één shot van 5 sec, staand, zonder gegenereerd geluid, met **Seedance 2.5** in Higgsfield:
+
+| Resolutie | Credits per shot |
+|---|---|
+| 480p (proef) | 15 |
+| 720p | 35 |
+| 1080p | 80 |
+
+Ter vergelijking, beelden: Soul 2.0 ± 0,12, GPT Image 2.6 met referentie 0,75, Seedream 5.5 ± 1,5 credit.
+
+**Een reel van ± 50 sec = ± 10 shots:**
+- Proeven: 10 shots × gemiddeld 2 pogingen × 15 = **± 300 credits**
+- Definitief in 720p: 10 × 35 = **± 350** → totaal **± 650 credits per reel**
+- Definitief in 1080p: 10 × 80 = **± 800** → totaal **± 1.100 credits per reel**
+
+**Per maand (± 6 reels):** ± 3.900 credits in 720p, ± 6.600 in 1080p. Dat is meer dan het Plus-abonnement (1.200 credits per maand).
+
+Manieren om het betaalbaar te houden:
+- **720p als standaard.** Op een telefoon is het verschil met 1080p klein; eventueel achteraf opschalen.
+- **Kortere reels** (30 sec = ± 6 shots) of minder shots per reel.
+- **Niet elk shot als video**: een stilstaand klei-beeld met een kleine camerabeweging in de montage is bijna gratis.
+- **Goedkopere modellen testen** (bv. Seedance 2.0 Mini) en het verschil in het leerlog zetten.
+- **Eerst een ritme van 1 reel per week**, en pas opschalen als de werkwijze staat.
+
+Prijzen veranderen vaak. Controleer ze per kwartaal en werk deze tabel bij.
+
 ## Storyboard: wel of niet?
 Een storyboard is een reeks stilstaande beelden, één per shot, die laat zien hoe de video eruit gaat zien. Je maakt het vóórdat je dure video's laat maken.
 

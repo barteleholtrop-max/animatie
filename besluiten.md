@@ -27,5 +27,6 @@
 - [ ] Wordt "Bart vlogt" (UGC-stijl) een vast format? Eerst één proefvideo in 480p (zie `01-serie-bijbel.md`, Filmopties)
 - [ ] Cinema Studio 4.0 (met AI-director) testen: blijft de klei-look, en blijven de personages gelijk? Daarna de vaste camera-instellingen invullen in `02-stijlgids.md`
 - [ ] Personages vastleggen met Higgsfield Elements of met Soul 2.0 / Soul ID? (zie `03-productie.md`, voorstel: Elements, Soul ID alleen testen)
+- [ ] Budget per maand en welk abonnement? (zie Budget in `03-productie.md`: ± 650 credits per reel in 720p)
 - [ ] Wie doet wat? (script, beelden, montage, posten)
 - [ ] Welke kinderen, buren of medewerkers mogen als personage in beeld, en hebben we daarvoor toestemming?
