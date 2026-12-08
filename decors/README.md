@@ -40,3 +40,22 @@ Maak het in de klei-stijl van `02-stijlgids.md`. Gebruik eventueel een echte fot
 
 Status: **Concept** → (decorsheet goedgekeurd door Bart en Rianne) → **Vastgezet**. Daarna alleen veranderen via `besluiten.md`.
 Echte veranderingen op de boerderij (nieuwe schuur, ander hek) mogen wél: dan maken we een nieuwe versie van de decorsheet en schrijven we de datum erbij.
+
+## 3D-maquette van de boerderij (Higgsfield 3D Jutsu)
+De boerderij bouwen we als **vaste 3D-studio**: een simpele maquette met de echte maten en indeling. Omdat de vormen vastliggen, staan schuur, hek en bar in elke shot op dezelfde plek.
+
+**Hoe het werkt**
+1. Maquette bouwen in **3D Jutsu** (Blender in Higgsfield, in de browser). Bouwen, aanpassen en renderen kost **geen credits**.
+2. **Vaste camera's** in de maquette, bijv. `CAM_erf_wijd`, `CAM_restaurant_tafel`, `CAM_restaurant_bar`. Elke vaste camera = een vaste shot die we steeds opnieuw kunnen gebruiken.
+3. Render per camera = **indeling van het decor**. Daar maakt de AI een klei-beeld van (*generate angles*, kost credits). Dat beeld gaat in de decorsheet.
+4. Video: het klei-beeld als **startbeeld** voor Seedance 2.5 (kost credits, eerst 480p).
+
+**Grenzen**
+- 3D Jutsu kan alleen eigen bouwsels (simpele vormen) en modellen uit de eigen catalogus gebruiken, **geen eigen 3D-scan** van de boerderij.
+- Een echte 3D-scan (Polycam, Luma, KIRI) kan wél in **Blender Studio** (gehuurde computer, kost credits per seconde) of in **Blender op je eigen computer** (gratis).
+- De maquette hoeft niet mooi te zijn: hij bepaalt alleen **waar alles staat**. De klei-look komt van de AI.
+
+**Wat Bart en Rianne aanleveren per plek**
+- Een plattegrond op papier (bovenaanzicht), met de maten in stappen of meters
+- Foto's vanaf 3–4 vaste punten (in de hoeken en in het midden), met daglicht
+- De 3 herkenningspunten (zie de kaart)
