@@ -7,6 +7,17 @@
 - **Wat leert de kijker (één zin)**:
 - **Status**: idee / script / beelden / montage / klaar / gepost
 
+## Promptvragen (zie `05-promptvragen.md`)
+- **Voor wie**:
+- **Waarom** (wat moet de kijker weten of voelen):
+- **Wat** (één zin):
+- **Wie**:
+- **Waar**:
+- **Wanneer** (seizoen, moment van de dag, weer):
+- **Gevoel / toon**:
+- **Lengte en platform**:
+- **Hoe eindigt het**:
+
 ## Script (max. 60 sec)
 | Tijd | Beeld | Tekst / geluid |
 |---|---|---|

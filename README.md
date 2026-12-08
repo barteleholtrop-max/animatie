@@ -14,6 +14,7 @@ Het bijzondere: je kijkt naar kleipoppetjes, en daarna kun je de echte boerderij
 | [`02-stijlgids.md`](02-stijlgids.md) | Hoe het eruitziet: klei-look, kleuren, camera, beeldformaat |
 | [`03-productie.md`](03-productie.md) | Hoe we een aflevering maken, stap voor stap, met of zonder echte klei |
 | [`04-publicatie.md`](04-publicatie.md) | Wanneer en waar we posten, lengte, ondertitels, AI-label |
+| [`05-promptvragen.md`](05-promptvragen.md) | Vragen die je bij elke video beantwoordt (wie, wat, waar, wanneer, voor wie) en de promptformule |
 | [`personages/`](personages/) | Eén kaart per personage (uiterlijk, karakter, stem, vaste prompt). **Karakters veranderen niet** |
 | [`afleveringen/`](afleveringen/) | Ideeënlijst, sjabloon en één bestand per aflevering |
 | [`besluiten.md`](besluiten.md) | Wat we besloten hebben en wat nog open staat |

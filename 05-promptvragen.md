@@ -1,0 +1,49 @@
+# Vragenlijst voor een goede prompt
+
+Een AI-video wordt pas goed als de prompt precies zegt wat je wilt. Beantwoord daarom **voor elke video** eerst deze vragen.
+Daarna zet je de antwoorden met de formule onderaan om in een prompt.
+
+Tip: je kunt deze vragen ook aan Claude laten stellen. Zeg dan: "Stel me de promptvragen voor een nieuwe video."
+
+## Deel 1: de hele video (één keer per aflevering)
+
+| Vraag | Voorbeeld |
+|---|---|
+| **Voor wie** is deze video? | Gezinnen met kinderen; mensen uit de buurt |
+| **Waarom**: wat moet de kijker na afloop weten of voelen? | "Een Jersey-koe geeft romige melk"; glimlachen |
+| **Wat** gebeurt er in één zin? | Eke 824 wil als eerste naar buiten in de lente |
+| **Wie** spelen er mee? | Eke 824, Boer Bart |
+| **Waar** speelt het? | Stal, daarna de weide |
+| **Wanneer**: seizoen, moment van de dag, weer? | Lente, vroege ochtend, dauw en zon |
+| **Welk gevoel** of welke toon? | Vrolijk en spannend, grappig einde |
+| **Hoe lang** en voor welk platform? | 45 sec, 9:16, alle platforms |
+| **Hoe eindigt** het? | Eke rent de wei in + "Kom het echt bekijken" |
+
+## Deel 2: elk shot (3–5 seconden)
+
+| Vraag | Voorbeeld |
+|---|---|
+| **Wie** is in beeld? (naam van de personagekaart) | Eke 824 |
+| **Wat doet** die precies? (één handeling) | Duwt met haar neus de staldeur open |
+| **Welke emotie** heeft het gezicht? | Nieuwsgierig, ogen wijd open |
+| **Waar** staat ze, en wat zie je op de achtergrond? | In de deuropening, wei met zon op de achtergrond |
+| **Wanneer**: licht en weer? | Vroege ochtend, zacht goudkleurig licht |
+| **Camera**: hoe dichtbij en vanuit welke hoek? | Close-up, ooghoogte van de koe |
+| **Camerabeweging**? | Langzaam naar achteren (dolly out) |
+| **Geluid** in dit shot? | Krakende deur, vogels |
+| **Wat mag NIET** gebeuren? | Geen extra koeien, geen tekst in beeld |
+
+## Formule: van antwoorden naar prompt
+
+> **[vaste stijl-prompt]** + **[vaste personagebeschrijving van de kaart]** + **[handeling]** + **[emotie]** + **[plek en achtergrond]** + **[licht, weer, seizoen]** + **[camera en beweging]**
+
+Voorbeeld (Engels, zo begrijpt de AI het meestal het best):
+
+> Stop-motion claymation, handmade plasticine figures with visible fingerprints, miniature farm set with felt grass and wooden barn, soft warm golden-hour lighting, shallow depth of field, vertical 9:16. Eke 824, a small Jersey cow made of plasticine: [vaste beschrijving van de kaart]. She pushes the barn door open with her nose, curious with wide eyes. Behind her a sunny green meadow with morning dew. Early spring morning. Close-up at cow eye level, slow dolly out.
+
+## Vaste regels
+- **Eén handeling per shot.** Twee dingen tegelijk gaat vaak mis.
+- Personagebeschrijving **altijd letterlijk kopiëren** van de kaart. Niet zelf anders opschrijven (karakters veranderen niet!).
+- Altijd ook de **referentiebeelden** van de personages meegeven.
+- Eerst testen in **480p**, pas na goedkeuring in 720/1080p.
+- Werkt een prompt goed? Bewaar hem in het afleveringsbestand, met het model en de seed.
