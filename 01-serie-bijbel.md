@@ -1,0 +1,59 @@
+# Seriebijbel
+
+## In één zin
+Een vrolijke kleianimatieserie waarin de dieren, de boer en de boerin van onze boerderij kleine avonturen beleven,
+en waarin we eerlijk laten zien hoe je een boerderij bouwt die 1000 jaar meegaat.
+
+## Werktitel
+_In te vullen._ (Ideeën: "Boer Bart en de 1000 jaar", "Klei op de Boerderij", "Het Erf".)
+
+## Voor wie
+- Gezinnen met kinderen (6–12 jaar) die het samen kijken
+- Volwassenen die geïnteresseerd zijn in voedsel, natuur en landbouw
+- Mensen uit de buurt die de boerderij kunnen bezoeken
+
+## Toon
+- **Warm en grappig**, nooit cynisch.
+- **Eerlijk**: ook tegenslagen (weer, regels, zieke dieren, geld) mogen erin, maar altijd met een lichte toets.
+- **Nieuwsgierig**: elke aflevering leert de kijker één ding over de boerderij.
+- Geen politiek of wijzen naar anderen. We vertellen óns verhaal.
+
+## Vaste opbouw van een reel (30–60 seconden)
+1. **Haak (0–3 sec)**: iets onverwachts of grappigs. Een kip die in de trekker zit, een koe met een plan.
+2. **Probleem of vraag**: wat willen ze, of wat gaat er mis?
+3. **Avontuur**: korte poging, iets loopt anders.
+4. **Het echte verhaal**: wat dit zegt over de boerderij (één zin, één feit).
+5. **Afsluiter**: vaste eindtune + "Kom het echt bekijken" (de brug naar de echte boerderij).
+
+Af en toe (bijvoorbeeld 1× per maand) een **"Klei en echt"-aflevering**: dezelfde scène in klei, en daarna de echte beelden van het erf.
+
+## De wereld
+- De boerderij in klei is een herkenbare, versimpelde versie van het echte erf: dezelfde schuur, dezelfde weide, dezelfde boom.
+- Belangrijke plekken krijgen een vaste naam en een eigen beschrijving (zie hieronder). Zo kan de kijker ze later in het echt terugvinden.
+
+| Plek | Beschrijving | Echte foto's |
+|---|---|---|
+| _Erf_ | _in te vullen_ | _map/link_ |
+| _Stal_ | _in te vullen_ | |
+| _Weide_ | _in te vullen_ | |
+| _Kippenhok_ | _in te vullen_ | |
+
+## Vaste regels
+- Dieren praten met elkaar, maar **de mensen verstaan ze niet** (of juist wél: kiezen en vastleggen in `besluiten.md`).
+- Niemand gaat echt dood of raakt ernstig gewond in beeld.
+- Elk personage blijft er altijd hetzelfde uitzien: zie de personagekaarten.
+- Seizoenen lopen gelijk met het echte jaar: in december ligt er (misschien) sneeuw, in mei zijn er kalfjes.
+
+## Grote lijn over twee jaar
+Twee jaar = **acht seizoenen van ongeveer 3 maanden**, gelijk met de echte seizoenen. Elk seizoen heeft een thema dat aansluit op wat er echt gebeurt.
+
+| Seizoen | Periode | Thema (voorstel) |
+|---|---|---|
+| 1 | winter 2027 | Kennismaking: wie wonen hier, en wat betekent "1000 jaar"? |
+| 2 | lente 2027 | Nieuw leven: kalfjes, kuikens, zaaien |
+| 3 | zomer 2027 | Bodem en water |
+| 4 | herfst 2027 | Oogst en wat er misging |
+| 5 | winter 2028 | _in te vullen_ |
+| 6 | lente 2028 | _in te vullen_ |
+| 7 | zomer 2028 | _in te vullen_ |
+| 8 | herfst 2028 | Terugblik: waar staan we nu op weg naar 1000 jaar? |

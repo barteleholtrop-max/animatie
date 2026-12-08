@@ -1,0 +1,28 @@
+# Afl. [nr] – [titel]
+
+- **Seizoen**:
+- **Geplande datum**:
+- **Personages**:
+- **Plek**:
+- **Wat leert de kijker (één zin)**:
+- **Status**: idee / script / beelden / montage / klaar / gepost
+
+## Script (max. 60 sec)
+| Tijd | Beeld | Tekst / geluid |
+|---|---|---|
+| 0–3 s | Haak: | |
+| 3–15 s | Probleem: | |
+| 15–40 s | Avontuur: | |
+| 40–52 s | Het echte verhaal: | |
+| 52–60 s | Afsluiter + "Kom het echt bekijken" | eindtune |
+
+## Shotlijst
+| # | Duur | Shot | Prompt / notitie | Klaar |
+|---|---|---|---|---|
+| 1 | 3 s | | | [ ] |
+| 2 | 4 s | | | [ ] |
+
+## Posttekst
+- Tekst:
+- Vraag aan de kijker:
+- Hashtags:

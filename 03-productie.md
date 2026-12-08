@@ -1,0 +1,47 @@
+# Productie: hoe maken we een aflevering?
+
+## Moet je kleipoppetjes kunnen maken?
+**Nee.** Er zijn drie routes. We raden route C aan.
+
+| Route | Hoe | Voor | Tegen |
+|---|---|---|---|
+| **A. Volledig AI** | Personages en scènes worden met AI gemaakt in klei-stijl | Snel, geen kleiwerk, 2×/week haalbaar | Personages kunnen per shot iets veranderen |
+| **B. Echte stop-motion** | Echte poppetjes, foto voor foto | Echt ambacht, uniek | Heel veel werk: 1 minuut ≈ 1–2 weken. 2×/week niet haalbaar |
+| **C. Hybride (aanbevolen)** | Eén keer per personage een simpel echt kleipoppetje (of een AI-ontwerp) maken. Daarvan foto's als vaste referentie. Daarna maakt de AI de scènes | De AI houdt zich aan echte referenties, dus consistenter. En de echte poppetjes kun je op de boerderij laten zien | Eenmalig wat knutselwerk |
+
+Bij route C hoeft het poppetje niet mooi te zijn: de AI maakt het netjes, het gaat om vaste vormen en kleuren.
+De echte poppetjes kunnen later een fotoplek of vitrine op de boerderij worden: de brug tussen klei en echt.
+
+## Het grootste risico: consistentie
+Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzien. Daarvoor:
+1. **Personagekaart** per figuur (zie `personages/`), met een vaste beschrijving en vaste referentiebeelden.
+2. **Referentieblad**: per personage één beeld van voren, opzij, achter en een paar gezichtsuitdrukkingen. Altijd deze beelden meegeven aan de AI.
+3. **Vaste stijl-prompt** (zie `02-stijlgids.md`).
+4. **Stemmen vastleggen**: steeds dezelfde (eigen of AI-)stem per personage.
+5. Liever **veel korte shots (3–5 sec)** dan lange shots: daarin verandert minder.
+
+## Werkwijze per aflevering (± 3–5 uur)
+1. **Idee kiezen** uit `afleveringen/ideeen.md`.
+2. **Script** schrijven met het sjabloon `afleveringen/_sjabloon.md` (max. 60 sec, ± 100–130 woorden).
+3. **Shotlijst**: 6–12 shots van 3–5 sec.
+4. **Beelden maken**: per shot eerst een stilstaand beeld (met referenties), pas daarna dat beeld laten bewegen (beeld-naar-video).
+5. **Stem en geluid**: stemmen inspreken (of AI-stem), plus geluiden van de echte boerderij. Echte koeiengeloei is een mooi detail.
+6. **Monteren**: met ondertitels, vaste openings- en eindtune, en een eindkaart "Bezoek de boerderij".
+7. **Controle** met de checklist hieronder, daarna inplannen.
+
+## Gereedschap (voorstel, nog kiezen)
+- **Beeld en video**: een AI-videotool die met referentiebeelden of vaste "personages" werkt (bv. Higgsfield, Runway, Kling, Veo).
+- **Stem**: eigen stem (het leukst en echtst), of een AI-stem met vaste instelling.
+- **Montage**: CapCut of DaVinci Resolve.
+- **Opslag**: één gedeelde map met per aflevering de beelden. Hier in GitHub alleen de afspraken, scripts en shotlijsten (geen grote videobestanden).
+
+## Checklist voor publicatie
+- [ ] Zien alle personages eruit zoals op hun kaart?
+- [ ] Haak in de eerste 3 seconden?
+- [ ] Eén duidelijke boodschap over de boerderij?
+- [ ] Ondertitels kloppen?
+- [ ] Eindkaart met bezoekinformatie?
+- [ ] AI-label aangezet op het platform? (zie `04-publicatie.md`)
+
+## Voorraad opbouwen
+Begin pas met posten als er **minstens 6–8 afleveringen klaar** zijn. Dan kan een drukke week op de boerderij (oogst, kalveren) het schema niet breken.
