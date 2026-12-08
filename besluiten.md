@@ -17,7 +17,8 @@
 - [ ] Wat is de rol en het karakter van Rianne in de serie?
 - [ ] Uiterlijk en karakter van Bart, Rianne en Eke 824 invullen, en daarna vastzetten
 - [ ] Praten de dieren met de mensen, of alleen met elkaar?
-- [ ] Spreken we zelf de stemmen in?
+- [ ] Stemmen: elke keer zelf inspreken, stemkloon of een mix? (zie `06-stemmen.md`, voorstel: mix)
+- [ ] Wie of wat wordt de stem van Eke 824?
 - [ ] Welke AI-videotool gebruiken we? (eerst een proefaflevering maken met 1–2 tools)
 - [ ] Wordt "Bart vlogt" (UGC-stijl) een vast format? Eerst één proefvideo in 480p (zie `01-serie-bijbel.md`, Filmopties)
 - [ ] Personages vastleggen met Higgsfield Elements of met Soul 2.0 / Soul ID? (zie `03-productie.md`, voorstel: Elements, Soul ID alleen testen)

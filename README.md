@@ -15,6 +15,7 @@ Het bijzondere: je kijkt naar kleipoppetjes, en daarna kun je de echte boerderij
 | [`03-productie.md`](03-productie.md) | Hoe we een aflevering maken, stap voor stap, met of zonder echte klei |
 | [`04-publicatie.md`](04-publicatie.md) | Wanneer en waar we posten, lengte, ondertitels, AI-label |
 | [`05-promptvragen.md`](05-promptvragen.md) | Vragen die je bij elke video beantwoordt (wie, wat, waar, wanneer, voor wie) en de promptformule |
+| [`06-stemmen.md`](06-stemmen.md) | Wie spreekt wie in, zelf opnemen of stemkloon, opnametips |
 | [`leerlog.md`](leerlog.md) | Wat we leren per video; maandelijks gebruikt om de werkwijze te verbeteren |
 | [`personages/`](personages/) | Eén kaart per personage (uiterlijk, karakter, stem, vaste prompt). **Karakters veranderen niet** |
 | [`afleveringen/`](afleveringen/) | Ideeënlijst, sjabloon en één bestand per aflevering |

@@ -27,7 +27,7 @@ Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzie
 4. **Shotlijst**: 6–12 shots van 3–5 sec. Beantwoord per shot de shotvragen uit `05-promptvragen.md`.
 5. **Beelden maken**: per shot eerst een stilstaand beeld (met referenties), pas daarna dat beeld laten bewegen (beeld-naar-video).
    **Proefversies altijd in 480p** (zie "Credits besparen" hieronder).
-6. **Stem en geluid**: stemmen inspreken (of AI-stem), plus geluiden van de echte boerderij. Echte koeiengeloei is een mooi detail.
+6. **Stem en geluid**: stemmen inspreken of stemkloon gebruiken (zie `06-stemmen.md`), plus geluiden van de echte boerderij. Echte koeiengeloei is een mooi detail.
 7. **Monteren**: met ondertitels, vaste openings- en eindtune, en een eindkaart "Bezoek de boerderij".
 8. **Controle** met de checklist hieronder, daarna inplannen.
 
