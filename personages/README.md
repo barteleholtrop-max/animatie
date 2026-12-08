@@ -20,5 +20,6 @@ Kijkers herkennen Bart, Rianne en Eke 824 meteen. Dat is de kern van de serie.
 | Boer Bart | mens | [boer-bart.md](boer-bart.md) | Concept |
 | Rianne | mens (boerin) | [rianne.md](rianne.md) | Concept |
 | Eke 824 | koe (Jersey) | [eke-824.md](eke-824.md) | Concept |
+| Theunis | mens (kind) | [theunis.md](theunis.md) | Concept |
 
 Nieuwe personages komen later. Maak ze aan met [`_sjabloon.md`](_sjabloon.md).
