@@ -36,6 +36,8 @@ Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzie
 - **Personages vastleggen in Higgsfield** (uitgezocht op 2026-12-08):
   - **Soul 2.0 met Soul ID**: je traint één persoon met 5–20 foto's (± 10 min). Het is gemaakt voor **realistische mensen**, alleen voor **stilstaande beelden**, en werkt alleen in Soul 2.0 / Soul Cinema. Er past **één personage per beeld** in, en het werkt niet voor dieren.
   - **Elements**: je slaat een personage op vanaf één referentiebeeld. Dit werkt ook voor **dieren** (Eke 824), met **meerdere personages in één shot**, en in de video-modellen (o.a. Kling 3.0, Seedance 2.0).
+  - **Soul Cinema**: maakt **filmische, bioscoopachtige stilstaande beelden** (dramatisch licht, concept art), ook in 9:16 en 21:9. Kan met een Soul ID werken (één personage per beeld) en met één referentiebeeld.
+    Mogelijk handig voor: **startbeelden** van sfeervolle shots, **thumbnails/omslagen**, **posters** per seizoen en beelden van de **echte boerderij**. Testen of de klei-look blijft; het model trekt naar realistisch.
   - **Voorstel**: Elements als hoofdroute voor alle personages. Soul ID eventueel testen voor de klei-Bart of de klei-Rianne (480p/goedkope test), om te zien of het de klei-look vasthoudt.
 - **Stem**: eigen stem (het leukst en echtst), of een AI-stem met vaste instelling.
 - **Montage**: CapCut of DaVinci Resolve.
