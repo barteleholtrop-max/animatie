@@ -26,6 +26,20 @@ _Vastleggen na de eerste personagekaarten. Voorstel:_
   - Niet verplicht bij close-ups van gezichten en bij "Bart vlogt".
 - Ondertitels altijd aan (veel mensen kijken zonder geluid).
 
+## Vaste camera-instellingen (Cinema Studio 4.0)
+Na de eerste proefvideo's leggen we hier vast welke instellingen we **altijd** gebruiken. Zo blijft de look gelijk, net als de personages.
+
+| Instelling | Keuze | Opmerking |
+|---|---|---|
+| Camera | _na test invullen_ | |
+| Lens | _na test invullen_ | Groothoek-gevoel (± 24–28 mm) voor wijde shots |
+| Diafragma | _na test invullen_ | Groot diafragma (laag f-getal) = meer blur en bokeh |
+| Genre | _na test invullen_ | Iets familievriendelijks / animatie |
+| Licht | _na test invullen_ | Warm, zacht, gouden uur |
+| Kleurenpalet | _na test invullen_ | |
+| Tempo | _na test invullen_ | |
+| Geluid genereren | **uit** als we eigen stemmen gebruiken | |
+
 ## Vaste stijl-prompt
 Elke beeld- of videoprompt begint met dezelfde stijlzin, zodat alles bij elkaar past:
 

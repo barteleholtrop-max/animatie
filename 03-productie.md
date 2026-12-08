@@ -39,6 +39,13 @@ Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzie
   - **Soul Cinema**: maakt **filmische, bioscoopachtige stilstaande beelden** (dramatisch licht, concept art), ook in 9:16 en 21:9. Kan met een Soul ID werken (één personage per beeld) en met één referentiebeeld.
     Mogelijk handig voor: **startbeelden** van sfeervolle shots, **thumbnails/omslagen**, **posters** per seizoen en beelden van de **echte boerderij**. Testen of de klei-look blijft; het model trekt naar realistisch.
   - **Voorstel**: Elements als hoofdroute voor alle personages. Soul ID eventueel testen voor de klei-Bart of de klei-Rianne (480p/goedkope test), om te zien of het de klei-look vasthoudt.
+- **Cinema Studio 4.0 (Higgsfield), met "AI-director"** (uitgezocht op 2026-12-08):
+  - De AI-director **vult je prompt automatisch aan als regisseur**: camera, licht, tempo, genre.
+  - Je kunt zelf kiezen: **camera, lens, diafragma** (hoe groot het diafragma, hoe meer blur en bokeh), **montagetempo, genre, tijdperk, lichtopstelling** en **kleurenpalet**.
+  - Video's van 4–30 sec, staand 9:16, **480p**/720p/1080p. Een startbeeld en een eindbeeld, en tot 30 referentiebeelden (personages, plek, stijl).
+  - **Kansen**: blur, bokeh en een wijds gevoel stel je met lens en diafragma in, in plaats van ze met woorden te vragen. En als we **elke aflevering dezelfde instellingen** gebruiken, ziet de serie er steeds hetzelfde uit.
+  - **Risico's**: de AI-director herschrijft je prompt. Hij kan de personagebeschrijving veranderen of de klei-look "echter" maken. Controleer dus altijd of de personages nog kloppen met hun kaart. Zet ook het automatisch gegenereerde geluid uit als we eigen stemmen gebruiken.
+- **Seedance 2.5** heeft een **conceptmodus**: eerst een 480p-concept, en dat concept kun je binnen 7 dagen **afmaken in een hogere resolutie**. Dan blijft de video gelijk aan wat je hebt goedgekeurd. Dat lost het probleem op dat een nieuwe versie in hoge resolutie er anders uitziet.
 - **Stem**: eigen stem (het leukst en echtst), of een AI-stem met vaste instelling.
 - **Montage**: CapCut of DaVinci Resolve.
 - **Opslag**: één gedeelde map met per aflevering de beelden. Hier in GitHub alleen de afspraken, scripts en shotlijsten (geen grote videobestanden).
