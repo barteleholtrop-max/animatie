@@ -19,5 +19,6 @@
 - [ ] Praten de dieren met de mensen, of alleen met elkaar?
 - [ ] Spreken we zelf de stemmen in?
 - [ ] Welke AI-videotool gebruiken we? (eerst een proefaflevering maken met 1–2 tools)
+- [ ] Personages vastleggen met Higgsfield Elements of met Soul 2.0 / Soul ID? (zie `03-productie.md`, voorstel: Elements, Soul ID alleen testen)
 - [ ] Wie doet wat? (script, beelden, montage, posten)
 - [ ] Welke kinderen, buren of medewerkers mogen als personage in beeld, en hebben we daarvoor toestemming?
