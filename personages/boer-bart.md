@@ -24,5 +24,18 @@
 ## Status
 **Concept**: nog niet vastgezet. Zie `personages/README.md`.
 
-## Referentiebeelden
-_Nog te maken. Eerst een paar foto's van de echte Bart (voor, opzij) als basis voor het kleiontwerp._
+## Bronfoto's (echte Bart)
+Alleen invoer voor het kleiontwerp; hier mogen meerdere hoeken in.
+- Foto's echte Bart: _map/link_
+
+## Charactersheet (één duidelijke identiteit)
+Eén beeld met precies **drie delen**, en niet meer:
+1. **Voorkant**, heel lichaam
+2. **Achterkant**, heel lichaam
+3. **Eén close-up van het gezicht** (de kop)
+
+Neutrale houding, neutrale gezichtsuitdrukking, effen grijze achtergrond, gelijk licht.
+**Geen** extra gezichten, uitdrukkingen of hoeken op het sheet: meerdere gezichten kunnen voor de AI aanvoelen als verschillende personages en een **conflict** geven. Emoties maken we in de prompt van het shot.
+
+- Charactersheet (klei-versie): _bestand/link_
+- Goedgekeurd op: _datum_

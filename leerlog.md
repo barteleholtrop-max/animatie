@@ -18,6 +18,7 @@ Eén keer per maand gebruiken we dit om `05-promptvragen.md` en `03-productie.md
 | 2026-12-08 | Cursus CINEIMAGE (Soul) | Decorbeelden zonder personages: expliciet "geen mensen of figuren" zeggen | Voor lege decorbeelden |
 | 2026-12-08 | Cursus (beide skills) | Beide zijn gemaakt voor **realistische** beelden (huid, telefoonkwaliteit, fotorealisme). Voor ons vervangen door klei-zinnen | Eigen klei-versie maken |
 | 2026-12-08 | (cursus) | Soul Cinema (Higgsfield) is goed voor bioscoopachtige foto's | Als optie opgenomen in `03-productie.md`; nog testen met klei-look |
+| 2026-12-08 | Cursus les 4 (Create and Edit Assets) | "One clear identity": een charactersheet heeft voorkant, achterkant en één gezicht. Meer gezichten of uitdrukkingen geven een conflict | Personagekaarten en `03-productie.md` aangepast |
 | 2026-12-08 | (Bart) | Cinema Studio heeft een AI-director; je kunt er camera, lens, diafragma, licht en genre kiezen | Vaste camera-instellingen in de stijlgids (na test) |
 | 2026-12-08 | (uitgezocht) | Seedance 2.5 kan een 480p-concept later afmaken in hoge resolutie, zonder dat de video verandert | In `03-productie.md` |
 | 2026-12-08 | (Bart) | Wijds beeld simuleren met blur en bokeh geeft een cinematisch gevoel | Toegevoegd aan stijl-prompt, stijlgids en shotvragen |

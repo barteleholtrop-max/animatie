@@ -15,7 +15,7 @@ De echte poppetjes kunnen later een fotoplek of vitrine op de boerderij worden: 
 ## Het grootste risico: consistentie
 Over twee jaar moeten Bart, de koeien en de kippen er elke week hetzelfde uitzien. Daarvoor:
 1. **Personagekaart** per figuur (zie `personages/`), met een vaste beschrijving en vaste referentiebeelden.
-2. **Referentieblad**: per personage één beeld van voren, opzij, achter en een paar gezichtsuitdrukkingen. Altijd deze beelden meegeven aan de AI.
+2. **Charactersheet**: per personage één beeld met **voorkant, achterkant en één close-up van het gezicht**. Niet meer: meerdere gezichten of uitdrukkingen kunnen een conflict geven (één duidelijke identiteit). Altijd dit sheet meegeven aan de AI.
 3. **Vaste stijl-prompt** (zie `02-stijlgids.md`).
 4. **Stemmen vastleggen**: steeds dezelfde (eigen of AI-)stem per personage.
 5. Liever **veel korte shots (3–5 sec)** dan lange shots: daarin verandert minder.
