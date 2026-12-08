@@ -7,6 +7,7 @@
 | 2026-12-08 | Formaat: staande reels (9:16), 30–60 sec, 1 à 2 per week |
 | 2026-12-08 | Eerste vaste personages: Boer Bart, boerin Rianne en de koe Eke 824 (later komen er meer) |
 | 2026-12-08 | Karakters veranderen niet. Een vastgezet personage wordt alleen aangepast na een gezamenlijk besluit dat hier wordt genoteerd |
+| 2026-12-08 | Vaste stijl-prompt aangevuld: onscherp element op de voorgrond voor meer diepte |
 | 2026-12-08 | Proefvideo's altijd in 480p; pas na goedkeuring de definitieve versie in 1080p (of 720p) |
 
 ## Open vragen

@@ -14,11 +14,16 @@ _Vastleggen na de eerste personagekaarten. Voorstel:_
 ## Beeld
 - Formaat: **9:16 staand, 1080×1920**. Belangrijke dingen in het midden houden (platforms leggen er knoppen en tekst overheen).
 - Camera: vooral rustige shots op ooghoogte van de dieren. Weinig snelle bewegingen; dat valt op in de klei-stijl.
+- **Onscherpe voorgrond voor diepte**: in de meeste shots staat er iets **onscherps op de voorgrond**, zoals grashalmen, een hekpaal, stro, een emmer of een bloem. Dat geeft diepte en laat het extra op een echte miniatuurset lijken.
+  - Zet het aan de **rand** van het beeld (links of rechts, of onderin), nooit voor het gezicht van een personage.
+  - Maximaal ongeveer een kwart van het beeld.
+  - Kies iets dat op die plek hoort (stro in de stal, gras in de weide).
+  - Niet verplicht bij close-ups van gezichten en bij "Bart vlogt".
 - Ondertitels altijd aan (veel mensen kijken zonder geluid).
 
 ## Vaste stijl-prompt
 Elke beeld- of videoprompt begint met dezelfde stijlzin, zodat alles bij elkaar past:
 
-> Stop-motion claymation, handmade plasticine figures with visible fingerprints, miniature farm set with felt grass and wooden barn, soft warm golden-hour lighting, shallow depth of field, vertical 9:16.
+> Stop-motion claymation, handmade plasticine figures with visible fingerprints, miniature farm set with felt grass and wooden barn, soft warm golden-hour lighting, shallow depth of field with a soft out-of-focus foreground element for depth, vertical 9:16.
 
 Pas deze zin alleen samen aan, en noteer het in `besluiten.md`.
