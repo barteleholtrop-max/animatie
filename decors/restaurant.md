@@ -1,7 +1,7 @@
 # Decor: Restaurant (in de schuur)
 
 - **Status**: Concept (beschrijving uit de eerste schermafbeelding; Bart en Rianne vullen aan en keuren goed)
-- **Echte plek**: het restaurant in de verbouwde schuur. Op de plattegrond waarschijnlijk het **Gastenverblijf (156 m²)**, naast de winkel en de verwerking (_nog bevestigen_)
+- **Echte plek**: het restaurant in de verbouwde schuur. Op de plattegrond is dit het **Gastenverblijf (156 m²)**, naast de winkel en de verwerking (bevestigd door Bart, 2026-12-09)
 - **Echte foto's**: _map/link_
 
 ## Herkenningspunten (altijd zichtbaar)
@@ -37,3 +37,4 @@ Location: the farm restaurant inside an old converted barn. Rough dark wooden ro
 | 2026-12-08 | Eerste concept | Nodig voor test 01 |
 | 2026-12-09 | Blender-maquette en vaste camera's toegevoegd | Vaste studio voor elke film |
 | 2026-12-09 | Gekoppeld aan het Gastenverblijf (156 m²) op de plattegrond | Plattegrond ontvangen |
+| 2026-12-09 | Bevestigd: restaurant = Gastenverblijf | Bart |

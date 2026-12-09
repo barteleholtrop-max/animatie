@@ -50,7 +50,7 @@ Elke vaste plek krijgt een decorkaart en een decorsheet in `decors/`.
 
 | Plek | Beschrijving | Echte foto's |
 |---|---|---|
-| Restaurant (schuur) | zie `decors/restaurant.md` | _map/link_ |
+| Restaurant (Gastenverblijf) | zie `decors/restaurant.md` | _map/link_ |
 | _Erf_ | zie `decors/erf.md` | _map/link_ |
 | Melkveestal | zie `decors/melkveestal.md` | _map/link_ |
 | Speelschuur | zie `decors/speelschuur.md` | _map/link_ |

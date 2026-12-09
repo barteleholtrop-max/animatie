@@ -45,7 +45,7 @@ Bron: de situatieschets van de gebouwen (schaal 1:120, met maatlijn). Het bestan
 | Ruimte | Oppervlak | Decorkaart |
 |---|---|---|
 | Melkveestal (overdekt) | 660 m² | [melkveestal.md](melkveestal.md) |
-| Gastenverblijf | 156 m² | [restaurant.md](restaurant.md) (_nog bevestigen_) |
+| Gastenverblijf | 156 m² | [restaurant.md](restaurant.md) (= het restaurant uit de serie) |
 | Speelschuur (30 gasten) | 120 m² | [speelschuur.md](speelschuur.md) |
 | Privé (woonhuis) | 88 m² | _geen decor_ |
 | Winkel | 84 m² | _misschien later_ |
