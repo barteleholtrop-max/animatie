@@ -51,10 +51,12 @@ Besloten op 2026-12-09 (zie `besluiten.md`): we bouwen in **Blender op de Chrome
 - **Claude Code** bedient Blender rechtstreeks: je beschrijft wat je wilt en Claude bouwt het.
 - Het bestand staat bij ons zelf en blijft altijd hetzelfde.
 
-**Opstelling**
-- Blender 5.3.1 in Linux op de Chromebook (map `~/blender-5.3.1-linux-x64/`).
-- Add-on **Blender MCP** in Blender (paneel `N` → tabblad *MCP for Blender* → *Connect*). Gegevens delen staat **uit**.
-- Claude Code in de Terminal, gestart vanuit de studiomap: `cd ~/boerderij-studio && claude`. De koppeling heet `blender` (`/mcp` moet een groen vinkje geven).
+**Opstelling** (alle stappen en de scripts staan in [blender-opstelling.md](blender-opstelling.md))
+- **Starten:** klik op het icoon **Boerderij-studio** op de plank van de Chromebook. Blender opent met `boerderij-studio.blend`, de MCP-koppeling verbindt vanzelf en na ± 8 seconden opent Claude Code in de studiomap.
+- Blender 5.3.1 in Linux op de Chromebook (`~/blender-5.3.1-linux-x64/blender`).
+- Add-on **MCP for Blender** (paneel `N` → tabblad *MCP for Blender*). Verbindt automatisch; anders zelf op *Connect* klikken. Gegevens delen staat **uit**.
+- Claude Code in de studiomap `~/boerderij-studio`, ingelogd met het Claude Pro-abonnement. De koppeling heet `blender` (`/mcp` moet een groen vinkje geven).
+- Add-on **Blosm** met een eigen Google-sleutel (project *Boerderij in 3d* in Google Cloud, alleen *Map Tiles API*). Hiermee staat de luchtfoto van het echte erf als **onderlegger** in Blender (collectie `Google_onderlegger`, niet selecteerbaar, uit voor renders). Alleen om op na te bouwen: niet in de video's gebruiken.
 - Vast bestand: `~/boerderij-studio/boerderij-studio.blend`. Testrenders in `~/boerderij-studio/renders/`.
 - Voor elke nieuwe film: open de studio en sla hem meteen op onder een nieuwe naam (bijv. `film-01.blend`). De studio zelf verandert alleen via `besluiten.md`.
 
