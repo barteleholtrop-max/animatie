@@ -1,7 +1,7 @@
 # Decor: Restaurant (in de schuur)
 
 - **Status**: Concept (beschrijving uit de eerste schermafbeelding; Bart en Rianne vullen aan en keuren goed)
-- **Echte plek**: het restaurant in de verbouwde schuur
+- **Echte plek**: het restaurant in de verbouwde schuur. Op de plattegrond waarschijnlijk het **Gastenverblijf (156 m²)**, naast de winkel en de verwerking (_nog bevestigen_)
 - **Echte foto's**: _map/link_
 
 ## Herkenningspunten (altijd zichtbaar)
@@ -27,7 +27,7 @@ Location: the farm restaurant inside an old converted barn. Rough dark wooden ro
 | 3 | Lampionnen en bar dichtbij | | |
 
 - **Higgsfield-element**: `@restaurant`
-- **Blender-maquette**: collectie `Restaurant` in `boerderij-studio.blend`. Aangenomen maten: 20 × 10 m, nokhoogte 7 m (_echte maten nog aanleveren_)
+- **Blender-maquette**: collectie `Restaurant` in `boerderij-studio.blend`. Maten: volgens de plattegrond 156 m² (eerder aangenomen 20 × 10 m; aanpassen aan de plattegrond). Nokhoogte nog meten
 - **Vaste camera's**: `CAM_restaurant_wijd` (overzicht vanaf de ingang), `CAM_restaurant_tafel` (eind van de lange tafel), `CAM_restaurant_bar` (schuin op de bar)
 - **Vaste Cinema Studio-instellingen**: licht _…_, lens _…_, palet _…_ (na test 01 invullen)
 
@@ -36,3 +36,4 @@ Location: the farm restaurant inside an old converted barn. Rough dark wooden ro
 |---|---|---|
 | 2026-12-08 | Eerste concept | Nodig voor test 01 |
 | 2026-12-09 | Blender-maquette en vaste camera's toegevoegd | Vaste studio voor elke film |
+| 2026-12-09 | Gekoppeld aan het Gastenverblijf (156 m²) op de plattegrond | Plattegrond ontvangen |

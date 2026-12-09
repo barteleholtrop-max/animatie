@@ -52,7 +52,8 @@ Elke vaste plek krijgt een decorkaart en een decorsheet in `decors/`.
 |---|---|---|
 | Restaurant (schuur) | zie `decors/restaurant.md` | _map/link_ |
 | _Erf_ | zie `decors/erf.md` | _map/link_ |
-| _Stal_ | _in te vullen_ | |
+| Melkveestal | zie `decors/melkveestal.md` | _map/link_ |
+| Speelschuur | zie `decors/speelschuur.md` | _map/link_ |
 | _Weide_ | _in te vullen_ | |
 | _Kippenhok_ | _in te vullen_ | |
 

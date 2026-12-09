@@ -29,7 +29,7 @@
 - [ ] Cinema Studio 4.0 (met AI-director) testen: blijft de klei-look, en blijven de personages gelijk? Daarna de vaste camera-instellingen invullen in `02-stijlgids.md`
 - [ ] Personages vastleggen met Higgsfield Elements of met Soul 2.0 / Soul ID? (zie `03-productie.md`, voorstel: Elements, Soul ID alleen testen)
 - [ ] Budget per maand en welk abonnement? (zie Budget in `03-productie.md`: ± 650 credits per reel in 720p)
-- [ ] Decors vastleggen: herkenningspunten en foto's van restaurant, erf, stal, weide en kippenhok (zie `decors/`). Eerst restaurant (voor test 01) en erf
-- [ ] Echte maten van het restaurant (nu aangenomen: 20 × 10 m, nok 7 m) en de plattegrond van het erf aanleveren, zodat de Blender-maquette klopt
+- [ ] Decors vastleggen: herkenningspunten en foto's van restaurant (gastenverblijf), erf, melkveestal, speelschuur, weide en kippenhok (zie `decors/`). Eerst restaurant (voor test 01) en erf
+- [ ] Is het restaurant uit de serie het Gastenverblijf (156 m²) op de plattegrond? En de hoogtes (goot en nok) van de gebouwen meten, zodat de Blender-maquette klopt
 - [ ] Wie doet wat? (script, beelden, montage, posten)
 - [ ] Welke kinderen, buren of medewerkers mogen als personage in beeld, en hebben we daarvoor toestemming?

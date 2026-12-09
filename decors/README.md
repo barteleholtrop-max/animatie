@@ -32,11 +32,26 @@ Maak het in de klei-stijl van `02-stijlgids.md`. Gebruik eventueel een echte fot
 ## Overzicht
 | Plek | Kaart | Status | Element |
 |---|---|---|---|
-| Restaurant (in de schuur) | [restaurant.md](restaurant.md) | Concept | _nog maken_ |
+| Restaurant (Gastenverblijf, 156 m²) | [restaurant.md](restaurant.md) | Concept | _nog maken_ |
 | Erf | [erf.md](erf.md) | Concept | _nog maken_ |
-| Stal | _nog maken_ | | |
+| Melkveestal (660 m²) | [melkveestal.md](melkveestal.md) | Concept | _nog maken_ |
+| Speelschuur (120 m²) | [speelschuur.md](speelschuur.md) | Concept | _nog maken_ |
 | Weide | _nog maken_ | | |
 | Kippenhok | _nog maken_ | | |
+
+### Plattegrond van de gebouwen
+Bron: de situatieschets van de gebouwen (schaal 1:120, met maatlijn). Het bestand zelf staat **niet** in GitHub. Let op: de noordpijl op de tekening wijst naar beneden.
+
+| Ruimte | Oppervlak | Decorkaart |
+|---|---|---|
+| Melkveestal (overdekt) | 660 m² | [melkveestal.md](melkveestal.md) |
+| Gastenverblijf | 156 m² | [restaurant.md](restaurant.md) (_nog bevestigen_) |
+| Speelschuur (30 gasten) | 120 m² | [speelschuur.md](speelschuur.md) |
+| Privé (woonhuis) | 88 m² | _geen decor_ |
+| Winkel | 84 m² | _misschien later_ |
+| Verwerking | 44 m² + 30 m² (Verwerking 2, aan de stal) | _misschien later_ |
+| WC | 25 m² | _geen decor_ |
+| Opslag | _klein_ | _geen decor_ |
 
 Status: **Concept** → (decorsheet goedgekeurd door Bart en Rianne) → **Vastgezet**. Daarna alleen veranderen via `besluiten.md`.
 Echte veranderingen op de boerderij (nieuwe schuur, ander hek) mogen wél: dan maken we een nieuwe versie van de decorsheet en schrijven we de datum erbij.
