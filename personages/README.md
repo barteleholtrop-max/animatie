@@ -7,6 +7,7 @@ Kijkers herkennen Bart, Rianne en Eke 824 meteen. Dat is de kern van de serie.
 ### Hoe we dat bewaken
 1. **Elk personage heeft één kaart** in deze map. Die kaart is de waarheid.
    Bij elke kaart hoort een **charactersheet van precies 3 afbeeldingen**: (1) voorkant, (2) achterkant, (3) close-up van het gezicht, licht gedraaid. Niet meer, anders kan de AI in de war raken.
+   Op de voorkant (1) blijft het **gezicht leeg (een wit vlak)**. Zo staat er maar **één gezicht** op de sheet, de close-up (3), en ziet het systeem geen meerdere personen. De achterkant (2) heeft vanzelf geen gezicht.
 2. Een kaart heeft een status:
    - **Concept**: we zijn nog aan het ontwerpen en mogen alles aanpassen.
    - **Vastgezet**: het uiterlijk, de stem, de vaste prompt en de referentiebeelden liggen vast. Vanaf nu gebruiken we in elke aflevering **alleen** deze referentiebeelden en deze prompt.
