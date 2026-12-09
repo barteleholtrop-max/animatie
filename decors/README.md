@@ -57,5 +57,6 @@ De boerderij bouwen we als **vaste 3D-studio**: een simpele maquette met de echt
 
 **Wat Bart en Rianne aanleveren per plek**
 - Een plattegrond op papier (bovenaanzicht), met de maten in stappen of meters
+- Een **rondloop-video** van 30–60 sec: langzaam lopen, telefoon recht, ooghoogte, daglicht. Claude haalt er losse beelden uit en bouwt daarmee de maquette (alleen de grote vormen; materialen en details laten we weg)
 - Foto's vanaf 3–4 vaste punten (in de hoeken en in het midden), met daglicht
 - De 3 herkenningspunten (zie de kaart)
