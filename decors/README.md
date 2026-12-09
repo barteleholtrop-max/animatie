@@ -41,19 +41,34 @@ Maak het in de klei-stijl van `02-stijlgids.md`. Gebruik eventueel een echte fot
 Status: **Concept** → (decorsheet goedgekeurd door Bart en Rianne) → **Vastgezet**. Daarna alleen veranderen via `besluiten.md`.
 Echte veranderingen op de boerderij (nieuwe schuur, ander hek) mogen wél: dan maken we een nieuwe versie van de decorsheet en schrijven we de datum erbij.
 
-## 3D-maquette van de boerderij (Higgsfield 3D Jutsu)
+## 3D-maquette van de boerderij (Blender op de Chromebook)
 De boerderij bouwen we als **vaste 3D-studio**: een simpele maquette met de echte maten en indeling. Omdat de vormen vastliggen, staan schuur, hek en bar in elke shot op dezelfde plek.
+Besloten op 2026-12-09 (zie `besluiten.md`): we bouwen in **Blender op de Chromebook**, niet meer in Higgsfield 3D Jutsu.
+
+**Waarom Blender op de Chromebook**
+- Gratis: bouwen, aanpassen en renderen kost geen credits en geen huur.
+- Een echte 3D-scan van de boerderij (Polycam, Luma, KIRI) kan erin. In 3D Jutsu kan dat niet.
+- **Claude Code** bedient Blender rechtstreeks: je beschrijft wat je wilt en Claude bouwt het.
+- Het bestand staat bij ons zelf en blijft altijd hetzelfde.
+
+**Opstelling**
+- Blender 5.3.1 in Linux op de Chromebook (map `~/blender-5.3.1-linux-x64/`).
+- Add-on **Blender MCP** in Blender (paneel `N` → tabblad *MCP for Blender* → *Connect*). Gegevens delen staat **uit**.
+- Claude Code in de Terminal, gestart vanuit de studiomap: `cd ~/boerderij-studio && claude`. De koppeling heet `blender` (`/mcp` moet een groen vinkje geven).
+- Vast bestand: `~/boerderij-studio/boerderij-studio.blend`. Testrenders in `~/boerderij-studio/renders/`.
+- Voor elke nieuwe film: open de studio en sla hem meteen op onder een nieuwe naam (bijv. `film-01.blend`). De studio zelf verandert alleen via `besluiten.md`.
+
+**Vaste afspraken in de maquette**
+- Echte schaal, in meters. Eenvoudige blokvormen: de maquette bepaalt alleen **waar alles staat**. De klei-look komt van de AI.
+- Elke plek in een eigen collectie (`Restaurant`, `Erf`, `Stal`, …).
+- Render staand **1080 × 1920 (9:16)**, lens **± 26 mm**, camera laag (± 1 m, ooghoogte van de dieren), neutraal daglicht, geen personages.
+- Vaste camera's met vaste namen: `CAM_<plek>_<shot>`, bijv. `CAM_restaurant_wijd`, `CAM_restaurant_tafel`, `CAM_restaurant_bar`, `CAM_erf_wijd`. Elke vaste camera = een vaste shot die we steeds opnieuw gebruiken.
 
 **Hoe het werkt**
-1. Maquette bouwen in **3D Jutsu** (Blender in Higgsfield, in de browser). Bouwen, aanpassen en renderen kost **geen credits**.
-2. **Vaste camera's** in de maquette, bijv. `CAM_erf_wijd`, `CAM_restaurant_tafel`, `CAM_restaurant_bar`. Elke vaste camera = een vaste shot die we steeds opnieuw kunnen gebruiken.
-3. Render per camera = **indeling van het decor**. Daar maakt de AI een klei-beeld van (*generate angles*, kost credits). Dat beeld gaat in de decorsheet.
+1. Maquette bouwen in Blender (via Claude Code).
+2. Render per vaste camera = **indeling van het decor**.
+3. Daar maakt Higgsfield een klei-beeld van (kost credits). Dat beeld gaat in de decorsheet.
 4. Video: het klei-beeld als **startbeeld** voor Seedance 2.5 (kost credits, eerst 480p).
-
-**Grenzen**
-- 3D Jutsu kan alleen eigen bouwsels (simpele vormen) en modellen uit de eigen catalogus gebruiken, **geen eigen 3D-scan** van de boerderij.
-- Een echte 3D-scan (Polycam, Luma, KIRI) kan wél in **Blender Studio** (gehuurde computer, kost credits per seconde) of in **Blender op je eigen computer** (gratis).
-- De maquette hoeft niet mooi te zijn: hij bepaalt alleen **waar alles staat**. De klei-look komt van de AI.
 
 **Wat Bart en Rianne aanleveren per plek**
 - Een plattegrond op papier (bovenaanzicht), met de maten in stappen of meters

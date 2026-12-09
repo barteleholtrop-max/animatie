@@ -13,6 +13,7 @@
 | 2026-12-08 | Charactersheet = 3 afbeeldingen: voorkant, achterkant, close-up van het gezicht licht gedraaid. Geen extra gezichten of uitdrukkingen |
 | 2026-12-08 | We werken met **Higgsfield** (Cinema Studio, Seedance 2.5, Elements, 3D Jutsu). OpenArt blijft alleen ter vergelijking; hun 3D-studio is mooi en houden we in de gaten |
 | 2026-12-08 | Proefvideo's altijd in 480p; pas na goedkeuring de definitieve versie in 1080p (of 720p) |
+| 2026-12-09 | De 3D-maquette van de boerderij bouwen we in **Blender op de Chromebook** (gratis, Linux), niet in Higgsfield 3D Jutsu. Claude Code bedient Blender via de add-on *Blender MCP*. Het bestand is `~/boerderij-studio/boerderij-studio.blend`. Zie `decors/README.md` |
 
 ## Open vragen
 - [ ] Titel van de serie?
@@ -29,6 +30,6 @@
 - [ ] Personages vastleggen met Higgsfield Elements of met Soul 2.0 / Soul ID? (zie `03-productie.md`, voorstel: Elements, Soul ID alleen testen)
 - [ ] Budget per maand en welk abonnement? (zie Budget in `03-productie.md`: ± 650 credits per reel in 720p)
 - [ ] Decors vastleggen: herkenningspunten en foto's van restaurant, erf, stal, weide en kippenhok (zie `decors/`). Eerst restaurant (voor test 01) en erf
-- [ ] De boerderij als 3D-maquette in Higgsfield 3D Jutsu bouwen (gratis bouwen; zie `decors/README.md`)? Eerst proberen met het restaurant
+- [ ] Echte maten van het restaurant (nu aangenomen: 20 × 10 m, nok 7 m) en de plattegrond van het erf aanleveren, zodat de Blender-maquette klopt
 - [ ] Wie doet wat? (script, beelden, montage, posten)
 - [ ] Welke kinderen, buren of medewerkers mogen als personage in beeld, en hebben we daarvoor toestemming?
