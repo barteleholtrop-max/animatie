@@ -27,9 +27,12 @@ Location: the farm restaurant inside an old converted barn. Rough dark wooden ro
 | 3 | Lampionnen en bar dichtbij | | |
 
 - **Higgsfield-element**: `@restaurant`
+- **Blender-maquette**: collectie `Restaurant` in `boerderij-studio.blend`. Aangenomen maten: 20 × 10 m, nokhoogte 7 m (_echte maten nog aanleveren_)
+- **Vaste camera's**: `CAM_restaurant_wijd` (overzicht vanaf de ingang), `CAM_restaurant_tafel` (eind van de lange tafel), `CAM_restaurant_bar` (schuin op de bar)
 - **Vaste Cinema Studio-instellingen**: licht _…_, lens _…_, palet _…_ (na test 01 invullen)
 
 ## Versies
 | Datum | Wat veranderd | Waarom |
 |---|---|---|
 | 2026-12-08 | Eerste concept | Nodig voor test 01 |
+| 2026-12-09 | Blender-maquette en vaste camera's toegevoegd | Vaste studio voor elke film |
