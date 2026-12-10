@@ -14,6 +14,31 @@ Alles draait in **Linux op de Chromebook** (gebruiker `boerbart`).
 - Raak Blender niet aan terwijl Claude bouwt. Sla regelmatig op (**Ctrl + S**) en wacht tot onderin *Saved* staat.
 - Sluit het Terminal-venster van Blender niet: dan gaat Blender ook dicht.
 
+## Voorkeuren in Blender (één keer instellen)
+Via **Edit → Preferences**, daarna **☰ → Save Preferences**.
+
+| Tabblad | Instelling | Waarom |
+|---|---|---|
+| Input | **Emulate 3 Button Mouse** aan | Draaien met **Alt** + slepen op het touchpad |
+| Input | **Emulate Numpad** aan | Cijfertoetsen als numpad: **1** voor, **3** zij, **7** boven, **0** camera. Let op: in Edit Mode kies je punten/randen/vlakken dan met de drie icoontjes linksboven |
+| Navigation | **Orbit Around Selection** aan | Draaien om het aangeklikte blok, niet om een punt ver weg |
+| Navigation | **Zoom to Mouse Position** aan | Inzoomen waar de muis staat |
+| Viewport | **Viewport Anti-Aliasing** op *2 Samples* of *No Anti-Aliasing* | Sneller op de Chromebook |
+| Viewport | Textures → **Limit Size** op *2048* | Luchtfoto en scans lichter |
+| System | **Allow Online Access** aan | Nodig voor Blosm |
+
+## Rondkijken en aanpassen
+| Wat | Hoe |
+|---|---|
+| Alleen één blok zien | Blok aanklikken → **View → Local View → Toggle Local View** (nog een keer = terug) |
+| Weer in beeld | **View → Frame Selected** (of **Frame All**) |
+| Over het erf lopen | **Shift + `** (Walk Navigation): **W A S D**, **E/Q** omhoog/omlaag, **Tab** zwaartekracht, klik = stoppen |
+| Camera op dit standpunt | **Ctrl + Alt + 0** |
+| Blok verplaatsen / draaien / schalen | **G** / **R** / **S** (eventueel met **X**, **Y** of **Z**) |
+| Precieze maten | **N** → Item → Dimensions |
+| Vorm aanpassen | **Tab** (Edit Mode) → punten, randen of vlakken kiezen → **G** verplaatsen, **E** uittrekken, **Ctrl + R** extra lijn |
+| Terug | **Ctrl + Z**. Tussendoor opslaan: **Ctrl + S** |
+
 ## Wat er geïnstalleerd is
 | Onderdeel | Waar | Opmerking |
 |---|---|---|
