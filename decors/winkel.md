@@ -34,7 +34,9 @@ _Voorstel uit de foto's, nog bevestigen:_
 | Ramen naast de schuifdeur | 1,00 m breed (elk) |
 | Tegels bij de vriezerwand | 60 × 30 cm |
 | Houten deur naast de melktank | 0,92 m breed, 2,28 m hoog |
-| Melktank (lengte × hoogte) | _nog meten_ |
+| Melktank (tank zelf) | 1,96 m breed, 1,44 m hoog |
+| Melktank, bovenkant vanaf de vloer | 1,80 m (staat dus ± 0,36 m op poten) |
+| Melktank, uitloop aan de voorkant | 0,35 m boven de vloer, tappijp 0,35 m naar rechts |
 | Doorgang naar restaurant | 2,01 m breed |
 | Diepte ruimte aan de vriezerkant | 3,50 m |
 | Diepte ruimte aan de doorgangkant | 5,40 m |
@@ -61,3 +63,4 @@ A small farm shop with a light concrete floor and a white, partly sloped ceiling
 |---|---|---|
 | 2026-12-10 | Eerste versie uit 6 foto's | Winkel wordt nagebouwd in Blender |
 | 2026-12-10 | Maten toegevoegd | Gemeten door Bart |
+| 2026-12-10 | Maten melktank met uitloop | Gemeten door Bart; detailfoto volgt |
