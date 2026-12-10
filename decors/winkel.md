@@ -20,6 +20,7 @@ _Voorstel uit de foto's, nog bevestigen:_
 
 - **Plafond**: wit, deels schuin, met spotjes
 - **Vloer**: lichte betonvloer
+- **Vorm**: de voorkant met de glazen pui loopt **schuin**. De ruimte is 3,50 m diep aan de vriezerkant en 5,40 m aan de kant van de doorgang naar het restaurant
 - **Buitenkant**: zwarte gevel van overlappende planken, plat dak met een brede witte overstek
 
 ## Maten (gemeten door Bart, 2026-12-10)
@@ -33,9 +34,10 @@ _Voorstel uit de foto's, nog bevestigen:_
 | Ramen naast de schuifdeur | 1,00 m breed (elk) |
 | Tegels bij de vriezerwand | 60 × 30 cm |
 | Houten deur naast de melktank | 0,92 m breed, 2,28 m hoog |
-| _2,01 m breed_ | _nog navragen: welk onderdeel?_ |
 | Melktank (lengte × hoogte) | _nog meten_ |
-| Doorgang naar restaurant | _nog meten_ |
+| Doorgang naar restaurant | 2,01 m breed |
+| Diepte ruimte aan de vriezerkant | 3,50 m |
+| Diepte ruimte aan de doorgangkant | 5,40 m |
 
 ## Vaste decortekst (Engels, letterlijk in elke prompt)
 _Concept, vastzetten zodra de herkenningspunten bevestigd zijn:_
