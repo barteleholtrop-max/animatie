@@ -1,7 +1,7 @@
 # Decor: Winkel
 
 - **Status**: Concept (uit 6 foto's van Bart, 2026-12-10; herkenningspunten nog bevestigen door Bart en Rianne)
-- **Echte plek**: de **Winkel (84 m²)** op de plattegrond, tussen het erf en het restaurant (gastenverblijf)
+- **Echte plek**: de **Winkel (84 m²)** op de plattegrond, tussen het erf en het restaurant (gastenverblijf). Aanbouw aan de **keukenkant** van de stjelp, in de tussenruimte tussen de stjelp en de ligboxenstal (in Blender: `Tussenstuk`)
 - **Echte foto's**: op de Chromebook in `~/boerderij-studio/fotos/winkel/` (**niet** in GitHub zetten)
 
 ## Herkenningspunten (altijd zichtbaar)
@@ -37,6 +37,7 @@ _Voorstel uit de foto's, nog bevestigen:_
 | Melktank (tank zelf) | 1,96 m breed, 1,44 m hoog |
 | Melktank, bovenkant vanaf de vloer | 1,80 m (staat dus ± 0,36 m op poten) |
 | Melktank, uitloop aan de voorkant | 0,35 m boven de vloer, tappijp 0,35 m naar rechts |
+| Melktank, afstand tot de tegelwand | 0,60 m |
 | Doorgang naar restaurant | 2,01 m breed |
 | Diepte ruimte aan de vriezerkant | 3,50 m |
 | Diepte ruimte aan de doorgangkant | 5,40 m |
@@ -65,3 +66,4 @@ A small farm shop with a light concrete floor and a white, partly sloped ceiling
 | 2026-12-10 | Maten toegevoegd | Gemeten door Bart |
 | 2026-12-10 | Maten melktank met uitloop | Gemeten door Bart |
 | 2026-12-10 | Detailfoto melktank (7), beschrijving en decortekst aangevuld | Ovale tank, trapje, koelkast, tappijp |
+| 2026-12-10 | Plek (keukenkant, tussenruimte) en afstand melktank tot muur | Doorgegeven door Bart |
