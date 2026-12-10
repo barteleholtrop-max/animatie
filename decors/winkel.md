@@ -1,0 +1,56 @@
+# Decor: Winkel
+
+- **Status**: Concept (uit 6 foto's van Bart, 2026-12-10; herkenningspunten nog bevestigen door Bart en Rianne)
+- **Echte plek**: de **Winkel (84 m²)** op de plattegrond, tussen het erf en het restaurant (gastenverblijf)
+- **Echte foto's**: op de Chromebook in `~/boerderij-studio/fotos/winkel/` (**niet** in GitHub zetten)
+
+## Herkenningspunten (altijd zichtbaar)
+_Voorstel uit de foto's, nog bevestigen:_
+1. De **melktank** van rvs tegen de tegelwand
+2. De **bonte tegelwand** met een band van donkere tegels
+3. De **glazen pui** met automatische schuifdeur, in oranje muren
+
+## Indeling (de 4 muren)
+| Muur | Foto | Wat staat er |
+|---|---|---|
+| 1. Vriezerwand | `1-vriezerwand.jpg` | Vrieskist met houten ombouw en vriezers |
+| 2. Tegelwand | `2-tegelwand-melktank.jpg` | Bonte tegels, melktank, houten deur |
+| 3. Kastwand | `3-kastwand-doorgang.jpg`, `4-doorkijk-restaurant.jpg` | Schappen en kasten, doorgang naar het restaurant |
+| 4. Glazen pui | `5-glazen-pui-binnen.jpg`, `6-glazen-pui-buiten.jpg` | Automatische schuifdeur (± 1,80 m), oranje muren |
+
+- **Plafond**: wit, deels schuin, met spotjes
+- **Vloer**: lichte betonvloer
+- **Buitenkant**: zwarte gevel van overlappende planken, plat dak met een brede witte overstek
+
+## Maten (nog meten)
+| Wat | Maat |
+|---|---|
+| Plafondhoogte (vlakke deel) | _…_ |
+| Breedte glazen pui | _…_ |
+| Lengte vrieskist | _…_ |
+| Melktank (lengte × hoogte) | _…_ |
+| Houten deur (breedte × hoogte) | _…_ |
+| Doorgang naar restaurant | _…_ |
+| Hoogte band donkere tegels | _…_ |
+
+## Vaste decortekst (Engels, letterlijk in elke prompt)
+_Concept, vastzetten zodra de herkenningspunten bevestigd zijn:_
+```
+A small farm shop with a light concrete floor and a white, partly sloped ceiling with spotlights. Against a colourful tiled wall with a band of dark tiles stands a shiny stainless-steel milk tank, next to a wooden door. Opposite: a wall of shelves and cupboards with an open passage to the restaurant. One wall holds a chest freezer with a wooden surround. The front is a glass wall with an automatic sliding door, set in orange walls.
+```
+
+## Decorsheet (3 afbeeldingen)
+| # | Beeld | Bestand / media-id | Goedgekeurd |
+|---|---|---|---|
+| 1 | Overzicht wijd, recht van voren (naar de tegelwand met melktank) | | |
+| 2 | Zelfde plek, ± 45° gedraaid | | |
+| 3 | Herkenningspunten dichtbij (melktank, tegels) | | |
+
+- **Higgsfield-element**: `@winkel`
+- **Blender-maquette**: collectie `Winkel` in `boerderij-studio.blend`, nagebouwd uit de 4 muurfoto's en de maten. De KIRI-scan is niet bruikbaar (alleen één muur en een scheve vloer)
+- **Vaste camera's**: _nog kiezen_, bijv. `CAM_winkel_wijd` (1 m hoog, lens 26 mm, naar de tegelwand)
+
+## Versies
+| Datum | Wat veranderd | Waarom |
+|---|---|---|
+| 2026-12-10 | Eerste versie uit 6 foto's | Winkel wordt nagebouwd in Blender |

@@ -36,6 +36,7 @@ Maak het in de klei-stijl van `02-stijlgids.md`. Gebruik eventueel een echte fot
 | Erf | [erf.md](erf.md) | Concept | _nog maken_ |
 | Melkveestal (660 m²) | [melkveestal.md](melkveestal.md) | Concept | _nog maken_ |
 | Speelschuur (120 m²) | [speelschuur.md](speelschuur.md) | Concept | _nog maken_ |
+| Winkel (84 m²) | [winkel.md](winkel.md) | Concept | _nog maken_ |
 | Weide | _nog maken_ | | |
 | Kippenhok | _nog maken_ | | |
 
@@ -48,7 +49,7 @@ Bron: de situatieschets van de gebouwen (schaal 1:120, met maatlijn). Het bestan
 | Gastenverblijf | 156 m² | [restaurant.md](restaurant.md) (= het restaurant uit de serie) |
 | Speelschuur (30 gasten) | 120 m² | [speelschuur.md](speelschuur.md) |
 | Privé (woonhuis) | 88 m² | _geen decor_ |
-| Winkel | 84 m² | _misschien later_ |
+| Winkel | 84 m² | [winkel.md](winkel.md) |
 | Verwerking | 44 m² + 30 m² (Verwerking 2, aan de stal) | _misschien later_ |
 | WC | 25 m² | _geen decor_ |
 | Opslag | _klein_ | _geen decor_ |
