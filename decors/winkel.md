@@ -22,16 +22,20 @@ _Voorstel uit de foto's, nog bevestigen:_
 - **Vloer**: lichte betonvloer
 - **Buitenkant**: zwarte gevel van overlappende planken, plat dak met een brede witte overstek
 
-## Maten (nog meten)
+## Maten (gemeten door Bart, 2026-12-10)
 | Wat | Maat |
 |---|---|
-| Plafondhoogte (vlakke deel) | _…_ |
-| Breedte glazen pui | _…_ |
-| Lengte vrieskist | _…_ |
-| Melktank (lengte × hoogte) | _…_ |
-| Houten deur (breedte × hoogte) | _…_ |
-| Doorgang naar restaurant | _…_ |
-| Hoogte band donkere tegels | _…_ |
+| Plafond, lage kant | 2,32 m |
+| Plafond, hoge kant | 2,60 m |
+| Vrieskist (breed × hoog × diep) | 2,52 × 0,82 × 0,85 m |
+| Schuifdeur, één deel | 0,985 m breed |
+| Schuifdeur, helemaal open | 1,80 m doorgang |
+| Ramen naast de schuifdeur | 1,00 m breed (elk) |
+| Tegels bij de vriezerwand | 60 × 30 cm |
+| Houten deur naast de melktank | 0,92 m breed, 2,28 m hoog |
+| _2,01 m breed_ | _nog navragen: welk onderdeel?_ |
+| Melktank (lengte × hoogte) | _nog meten_ |
+| Doorgang naar restaurant | _nog meten_ |
 
 ## Vaste decortekst (Engels, letterlijk in elke prompt)
 _Concept, vastzetten zodra de herkenningspunten bevestigd zijn:_
@@ -54,3 +58,4 @@ A small farm shop with a light concrete floor and a white, partly sloped ceiling
 | Datum | Wat veranderd | Waarom |
 |---|---|---|
 | 2026-12-10 | Eerste versie uit 6 foto's | Winkel wordt nagebouwd in Blender |
+| 2026-12-10 | Maten toegevoegd | Gemeten door Bart |
