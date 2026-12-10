@@ -15,32 +15,36 @@ _Voorstel uit de foto's, nog bevestigen:_
 |---|---|---|
 | 1. Vriezerwand | `1-vriezerwand.jpg` | Vrieskist met houten ombouw en vriezers |
 | 2. Tegelwand | `2-tegelwand-melktank.jpg`, `7-melktank-uitloop.jpg` | Bonte tegels, melktank, houten deur |
-| 3. Kastwand | `3-kastwand-doorgang.jpg`, `4-doorkijk-restaurant.jpg` | Schappen en kasten, doorgang naar het restaurant |
+| 3. Kastwand | `3-kastwand-doorgang.jpg`, `4-doorkijk-restaurant.jpg` | Schappen en kasten, doorgang naar de keuken |
 | 4. Glazen pui | `5-glazen-pui-binnen.jpg`, `6-glazen-pui-buiten.jpg` | Automatische schuifdeur (± 1,80 m), oranje muren |
 
 - **Plafond**: wit, deels schuin, met spotjes
 - **Vloer**: lichte betonvloer
-- **Vorm**: de voorkant met de glazen pui loopt **schuin**. De ruimte is 3,50 m diep aan de vriezerkant en 5,40 m aan de kant van de doorgang naar het restaurant
+- **Vorm**: de voorkant met de glazen pui loopt **schuin**. De ruimte is 3,47 m diep aan de vriezerkant en 5,43 m aan de kastwand (de kant van de keuken)
+- **Pui, van vriezer naar kastwand**: raam 1,02, schuifdeur (opening 1,83), raam 1,02, dicht stuk 0,56 = 4,43 m schuin
 - **Buitenkant**: zwarte gevel van overlappende planken, plat dak met een brede witte overstek
 
 ## Maten (gemeten door Bart, 2026-12-10)
 | Wat | Maat |
 |---|---|
-| Plafond, lage kant | 2,32 m |
-| Plafond, hoge kant | 2,60 m |
+| Plafond bij de tegelwand (tot 2,65 m de ruimte in) | 2,31 m |
+| Plafond richting de pui (vanaf 3,17 m de ruimte in) | 2,53 m |
 | Vrieskist (breed × hoog × diep) | 2,52 × 0,82 × 0,85 m |
-| Schuifdeur, één deel | 0,985 m breed |
-| Schuifdeur, helemaal open | 1,80 m doorgang |
-| Ramen naast de schuifdeur | 1,00 m breed (elk) |
+| Schuifdeur, opening tussen de kozijnen | 1,83 m |
+| Ramen naast de schuifdeur | 1,02 m breed incl. kozijn (elk) |
+| Dicht stuk naast de pui (bij de kastwand) | 0,56 m (buiten zwarte planken) |
 | Tegels bij de vriezerwand | 60 × 30 cm |
 | Houten deur naast de melktank | 0,92 m breed, 2,28 m hoog |
 | Melktank (tank zelf) | 1,96 m breed, 1,44 m hoog |
 | Melktank, bovenkant vanaf de vloer | 1,80 m (staat dus ± 0,36 m op poten) |
 | Melktank, uitloop aan de voorkant | 0,35 m boven de vloer, tappijp 0,35 m naar rechts |
-| Melktank, afstand tot de tegelwand | 0,60 m |
-| Doorgang naar restaurant | 2,01 m breed |
-| Diepte ruimte aan de vriezerkant | 3,50 m |
-| Diepte ruimte aan de doorgangkant | 5,40 m |
+| Melktank, steekt uit de tegelwand | 0,82 m (de rest zit in de muur) |
+| Doorgang naar de keuken | 2,01 m breed |
+| Tegelwand (achterwand) | 3,97 m |
+| Breedte vlak achter de pui | 3,92 m |
+| Vriezerwand | 3,47 m |
+| Kastwand (lange wand, keukenkant) | 5,43 m |
+| Ligboxenstal begint buiten achter de pui | 0,46 m |
 
 ## Vaste decortekst (Engels, letterlijk in elke prompt)
 _Concept, vastzetten zodra de herkenningspunten bevestigd zijn:_
