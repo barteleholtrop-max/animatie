@@ -6,7 +6,7 @@
 
 ## Herkenningspunten (altijd zichtbaar)
 _Voorstel uit de foto's, nog bevestigen:_
-1. De **melktank** van rvs tegen de tegelwand
+1. De **melktank** van rvs tegen de tegelwand: liggend en **ovaal**, met een trapje met opstapje aan de voorkant, links een koelkast met display, onderaan het tapkraantje met een gebogen tappijp naar rechts, en gele en witte slangen vanaf het plafond
 2. De **bonte tegelwand** met een band van donkere tegels
 3. De **glazen pui** met automatische schuifdeur, in oranje muren
 
@@ -14,7 +14,7 @@ _Voorstel uit de foto's, nog bevestigen:_
 | Muur | Foto | Wat staat er |
 |---|---|---|
 | 1. Vriezerwand | `1-vriezerwand.jpg` | Vrieskist met houten ombouw en vriezers |
-| 2. Tegelwand | `2-tegelwand-melktank.jpg` | Bonte tegels, melktank, houten deur |
+| 2. Tegelwand | `2-tegelwand-melktank.jpg`, `7-melktank-uitloop.jpg` | Bonte tegels, melktank, houten deur |
 | 3. Kastwand | `3-kastwand-doorgang.jpg`, `4-doorkijk-restaurant.jpg` | Schappen en kasten, doorgang naar het restaurant |
 | 4. Glazen pui | `5-glazen-pui-binnen.jpg`, `6-glazen-pui-buiten.jpg` | Automatische schuifdeur (± 1,80 m), oranje muren |
 
@@ -44,7 +44,7 @@ _Voorstel uit de foto's, nog bevestigen:_
 ## Vaste decortekst (Engels, letterlijk in elke prompt)
 _Concept, vastzetten zodra de herkenningspunten bevestigd zijn:_
 ```
-A small farm shop with a light concrete floor and a white, partly sloped ceiling with spotlights. Against a colourful tiled wall with a band of dark tiles stands a shiny stainless-steel milk tank, next to a wooden door. Opposite: a wall of shelves and cupboards with an open passage to the restaurant. One wall holds a chest freezer with a wooden surround. The front is a glass wall with an automatic sliding door, set in orange walls.
+A small farm shop with a light concrete floor and a white, partly sloped ceiling with spotlights. Against a colourful tiled wall with a band of dark tiles stands a large horizontal oval stainless-steel milk tank on short legs, with a small ladder on its front, a cooling unit with a display on its left side, a tap with a curved spout near the floor, and yellow and white hoses coming down from the ceiling; next to it a wooden plank door. Opposite: a wall of shelves and cupboards with an open passage to the restaurant. One wall holds a chest freezer with a wooden surround. The front is a glass wall with an automatic sliding door, set in orange walls.
 ```
 
 ## Decorsheet (3 afbeeldingen)
@@ -63,4 +63,5 @@ A small farm shop with a light concrete floor and a white, partly sloped ceiling
 |---|---|---|
 | 2026-12-10 | Eerste versie uit 6 foto's | Winkel wordt nagebouwd in Blender |
 | 2026-12-10 | Maten toegevoegd | Gemeten door Bart |
-| 2026-12-10 | Maten melktank met uitloop | Gemeten door Bart; detailfoto volgt |
+| 2026-12-10 | Maten melktank met uitloop | Gemeten door Bart |
+| 2026-12-10 | Detailfoto melktank (7), beschrijving en decortekst aangevuld | Ovale tank, trapje, koelkast, tappijp |
