@@ -31,10 +31,8 @@ Elk Element krijgt een vaste naam, zodat je alles snel terugvindt door op het vo
 |---|---|---|---|---|
 | `char_bart` | Boer Bart | `c156cdd7-9f52-46bf-8ebd-4b905b97252f` | [boer-bart.md](personages/boer-bart.md) | Approved (was `char_bartele`) |
 | `char_rianne` | Rianne | `9703f435-47c4-4a22-a387-f7ddcd656fdd` | [rianne.md](personages/rianne.md) | Approved (was `char_rianne-1`) |
-| `char_theunis` | Theunis | `5aa2d86b-2c08-4fdd-81df-702e399b815b` | | **Dubbel, niet approved: wordt verwijderd** |
-| `theunis` → `char_theunis` | Theunis | `1d8d205b-c576-4ec4-b893-692fe8677896` | [theunis.md](personages/theunis.md) | Approved. Krijgt de naam `char_theunis` zodra de dubbele weg is |
-| `char_tjitte` | Tjitte | `f6974b61-124a-4b5d-864c-6871558f36c2` | | **Dubbel, niet approved: wordt verwijderd** |
-| `tjitte` → `char_tjitte` | Tjitte | `f6c99f36-042f-493a-8146-cf1d228ce239` | _geen kaart_ | Approved, met beschrijving van de mimiek. Krijgt de naam `char_tjitte` zodra de dubbele weg is |
+| `char_theunis` | Theunis | `1d8d205b-c576-4ec4-b893-692fe8677896` | [theunis.md](personages/theunis.md) | Approved |
+| `char_tjitte` | Tjitte | `f6c99f36-042f-493a-8146-cf1d228ce239` | _geen kaart_ | Approved, met beschrijving van de mimiek |
 | `char_nico` | Nico | `6e35a036-b8cb-43c2-a085-de083dbedf86` | _geen kaart_ | Na te kijken |
 | `char_lutzen` | Lutzen | `2d5ab915-6b54-46ef-a122-1d472abdd053` | _geen kaart_ | Approved (was `char_lutzen-1`) |
 | `char_minne` | Minne | `eb6b2789-7b74-4cf1-ac27-25ad26b9f93e` | _geen kaart_ | Approved (was `minne`) |
@@ -66,3 +64,4 @@ Elk Element krijgt een vaste naam, zodat je alles snel terugvindt door op het vo
 | 2026-12-15 | Register gemaakt uit de bestaande Elements in My Elements (ID's gecontroleerd in Higgsfield) | Claude |
 | 2026-12-15 | Naamafspraak: `char_`, `loc_`, `prop_` | Bart |
 | 2026-12-15 | Hernoemd in Higgsfield: `char_bart`, `char_rianne`, `char_lutzen`, `char_minne`, `loc_restaurant` | Claude, na akkoord Bart |
+| 2026-12-15 | Dubbele, niet goedgekeurde Theunis (`5aa2d86b-…`) en Tjitte (`f6974b61-…`) verwijderd; de goedgekeurde versies heten nu `char_theunis` en `char_tjitte` | Claude, na akkoord Bart |
