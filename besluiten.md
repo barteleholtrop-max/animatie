@@ -17,6 +17,7 @@
 | 2026-12-09 | Het **restaurant** uit de serie is het **Gastenverblijf** (156 m²) op de plattegrond. Zie `decors/restaurant.md` |
 | 2026-12-15 | **`woonhuis.blend` is de basisversie van de maquette** (meest compleet: woonhuis, restaurant, winkel, keuken, 25 vaste camera's). Bron: Google Drive, map *Boerderij-model back-up 2026-12-14*. Claude rendert in de cloud met Blender 5.3.1; de Chromebook is daarvoor niet meer nodig. Het erf staat nog alleen in `boerderij-studio.blend` |
 | 2026-12-15 | Rolverdeling: **ChatGPT bepaalt de uitstraling** (afspraken in `KARAKTERSHEETS.md` en `02-stijlgids.md`), **Claude doet techniek en uitvoering** (renders, Higgsfield, Elements, bijhouden in GitHub). Bart kiest het onderwerp, keurt goed en spreekt in |
+| 2026-12-15 | **Namen van Elements**: personages `char_<naam>` (bijv. `char_nico`), plekken `loc_<plek>` (bijv. `loc_winkel`), voorwerpen `prop_<voorwerp>`. Alle Elements met hun ID staan in `elementen.md` |
 
 ## Open vragen
 - [ ] Titel van de serie?

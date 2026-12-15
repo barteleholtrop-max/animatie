@@ -23,6 +23,7 @@ Het bijzondere: je kijkt naar kleipoppetjes, en daarna kun je de echte boerderij
 | [`decors/`](decors/) | Eén kaart en decorsheet per vaste plek (restaurant, erf, stal, …). **Het decor verandert niet** |
 | [`personages/`](personages/) | Eén kaart per personage (uiterlijk, karakter, stem, vaste prompt). **Karakters veranderen niet** |
 | [`afleveringen/`](afleveringen/) | Ideeënlijst, sjabloon en één bestand per aflevering |
+| [`elementen.md`](elementen.md) | Alle Higgsfield Elements met naam en ID, en de naamafspraak (`char_`, `loc_`, `prop_`) |
 | [`besluiten.md`](besluiten.md) | Wat we besloten hebben en wat nog open staat |
 
 ## Gouden regel
