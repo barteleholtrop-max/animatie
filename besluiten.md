@@ -15,6 +15,8 @@
 | 2026-12-08 | Proefvideo's altijd in 480p; pas na goedkeuring de definitieve versie in 1080p (of 720p) |
 | 2026-12-09 | De 3D-maquette van de boerderij bouwen we in **Blender op de Chromebook** (gratis, Linux), niet in Higgsfield 3D Jutsu. Claude Code bedient Blender via de add-on *Blender MCP*. Het bestand is `~/boerderij-studio/boerderij-studio.blend`. Zie `decors/README.md` |
 | 2026-12-09 | Het **restaurant** uit de serie is het **Gastenverblijf** (156 m²) op de plattegrond. Zie `decors/restaurant.md` |
+| 2026-12-15 | **`woonhuis.blend` is de basisversie van de maquette** (meest compleet: woonhuis, restaurant, winkel, keuken, 25 vaste camera's). Bron: Google Drive, map *Boerderij-model back-up 2026-12-14*. Claude rendert in de cloud met Blender 5.3.1; de Chromebook is daarvoor niet meer nodig. Het erf staat nog alleen in `boerderij-studio.blend` |
+| 2026-12-15 | Rolverdeling: **ChatGPT bepaalt de uitstraling** (afspraken in `KARAKTERSHEETS.md` en `02-stijlgids.md`), **Claude doet techniek en uitvoering** (renders, Higgsfield, Elements, bijhouden in GitHub). Bart kiest het onderwerp, keurt goed en spreekt in |
 
 ## Open vragen
 - [ ] Titel van de serie?
