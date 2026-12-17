@@ -93,3 +93,6 @@ Besloten op 2026-12-09 (zie `besluiten.md`): we bouwen in **Blender op de Chrome
 - Een **rondloop-video** van 30–60 sec: langzaam lopen, telefoon recht, ooghoogte, daglicht. Claude haalt er losse beelden uit en bouwt daarmee de maquette (alleen de grote vormen; materialen en details laten we weg)
 - Foto's vanaf 3–4 vaste punten (in de hoeken en in het midden), met daglicht
 - De 3 herkenningspunten (zie de kaart)
+
+## Drone
+Hoe we met de drone een kaart en 3D-scan van het erf maken (programma's en stappen): zie `drone-werkwijze.md`.

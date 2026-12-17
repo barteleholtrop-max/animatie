@@ -31,6 +31,6 @@
 - [ ] Personages vastleggen met Higgsfield Elements of met Soul 2.0 / Soul ID? (zie `03-productie.md`, voorstel: Elements, Soul ID alleen testen)
 - [ ] Budget per maand en welk abonnement? (zie Budget in `03-productie.md`: ± 650 credits per reel in 720p)
 - [ ] Decors vastleggen: herkenningspunten en foto's van restaurant (gastenverblijf), erf, melkveestal, speelschuur, weide en kippenhok (zie `decors/`). Eerst restaurant (voor test 01) en erf
-- [ ] De hoogtes (goot en nok) van de gebouwen meten, zodat de Blender-maquette klopt
+- [ ] De hoogtes (goot en nok) van de gebouwen meten, zodat de Blender-maquette klopt (melkveestal klaar: goot 2,19 m, nok 6,10 m; zie decors/melkveestal.md)
 - [ ] Wie doet wat? (script, beelden, montage, posten)
 - [ ] Welke kinderen, buren of medewerkers mogen als personage in beeld, en hebben we daarvoor toestemming?
