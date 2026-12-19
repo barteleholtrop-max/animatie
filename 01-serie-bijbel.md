@@ -25,6 +25,28 @@ _In te vullen._ (Ideeën: "Boer Bart en de 1000 jaar", "Klei op de Boerderij", "
 4. **Het echte verhaal**: wat dit zegt over de boerderij (één zin, één feit).
 5. **Afsluiter**: vaste eindtune + "Kom het echt bekijken" (de brug naar de echte boerderij).
 
+## Open loops: de kijker laten blijven hangen
+Een **open loop** (marketingterm) is een vraag of verhaal dat je opent, maar nog niet afmaakt. Ons hoofd wil weten hoe het afloopt,
+dus de kijker blijft kijken (of komt terug voor de volgende aflevering). Dit heet ook het *Zeigarnik-effect*: een onaf verhaal blijft in je hoofd hangen.
+We gebruiken dit in **reclames en in verhalen**: in de reel zelf, in de posttekst en tussen afleveringen.
+
+### Zo open je een loop
+| Soort | Voorbeeld | Waar |
+|---|---|---|
+| **Vraag stellen** | "Weet je wat er toen gebeurde?" | Haak (0–3 sec) of vlak voor het avontuur |
+| **Verhaal onderbreken** | "Nou, hij pakte de trekker en toen ging hij..." (en dan pas later verder) | Midden in de reel, of als cliffhanger aan het eind |
+| **Stel je voor** | "Wat zou het mooi zijn als wij dit probleem konden oplossen?" | Bij het probleem; de oplossing komt bij het echte verhaal |
+| **Iets beloven** | "Aan het eind zie je waarom Eke 824 dit nooit meer doet." | Haak |
+| **Vervolg aankondigen** | "Of het gelukt is? Dat zie je zaterdag." | Afsluiter (brug naar de volgende aflevering) |
+
+### Regels
+- **Elke loop gaat ook weer dicht.** In dezelfde reel, of uiterlijk in de volgende aflevering. Een loop die nooit sluit voelt als clickbait, en dan haken mensen af.
+- **Eén hoofdloop per reel.** Meer vragen tegelijk maakt het onrustig.
+- De loop past bij de vaste opbouw: **openen** bij de haak of het probleem, **sluiten** bij het echte verhaal.
+- Een cliffhanger naar de volgende aflevering hooguit af en toe, en dan altijd binnen een week afmaken (de kijker moet erop kunnen rekenen).
+- Ook in de **posttekst** mag een open vraag staan (zie `04-publicatie.md`).
+- Het blijft warm en eerlijk: geen nep-spanning en geen dingen beloven die niet in de video zitten.
+
 Af en toe (bijvoorbeeld 1× per maand) een **"Klei en echt"-aflevering**: dezelfde scène in klei, en daarna de echte beelden van het erf.
 
 ## Filmopties (formats)

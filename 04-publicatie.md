@@ -14,6 +14,7 @@
 
 ## Vaste tekst bij elke post
 - Korte zin over de aflevering + één vraag aan de kijker (dat levert reacties op).
+- Liefst met een **open loop**: begin de tekst met een vraag of half verhaal, zodat mensen de video afkijken ("Weet je wat Eke 824 vanochtend deed? 👀"). Zie `01-serie-bijbel.md`, Open loops.
 - "Afl. X · Seizoen Y"
 - Link of verwijzing naar bezoekinformatie van de boerderij.
 - Vaste hashtags: _in te vullen_.

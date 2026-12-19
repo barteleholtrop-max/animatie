@@ -6,6 +6,7 @@
 - **Personages**:
 - **Plek**:
 - **Wat leert de kijker (één zin)**:
+- **Open loop** (welke vraag opent de reel, en waar gaat die dicht?):
 - **Status**: idee / script / beelden / montage / klaar / gepost
 
 ## Promptvragen (zie `05-promptvragen.md`)
@@ -22,10 +23,10 @@
 ## Script (max. 60 sec)
 | Tijd | Beeld | Tekst / geluid |
 |---|---|---|
-| 0–3 s | Haak: | |
+| 0–3 s | Haak (open loop openen): | |
 | 3–15 s | Probleem: | |
 | 15–40 s | Avontuur: | |
-| 40–52 s | Het echte verhaal: | |
+| 40–52 s | Het echte verhaal (open loop sluiten): | |
 | 52–60 s | Afsluiter + "Kom het echt bekijken" | eindtune |
 
 ## Shotlijst
@@ -51,5 +52,5 @@
 
 ## Posttekst
 - Tekst:
-- Vraag aan de kijker:
+- Vraag aan de kijker (open loop?):
 - Hashtags:

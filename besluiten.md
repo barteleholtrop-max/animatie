@@ -15,6 +15,7 @@
 | 2026-12-08 | Proefvideo's altijd in 480p; pas na goedkeuring de definitieve versie in 1080p (of 720p) |
 | 2026-12-09 | De 3D-maquette van de boerderij bouwen we in **Blender op de Chromebook** (gratis, Linux), niet in Higgsfield 3D Jutsu. Claude Code bedient Blender via de add-on *Blender MCP*. Het bestand is `~/boerderij-studio/boerderij-studio.blend`. Zie `decors/README.md` |
 | 2026-12-09 | Het **restaurant** uit de serie is het **Gastenverblijf** (156 m²) op de plattegrond. Zie `decors/restaurant.md` |
+| 2026-12-19 | In reels, reclames en postteksten gebruiken we **open loops** (een vraag of half verhaal dat later wordt afgemaakt), zodat kijkers blijven hangen. Elke loop gaat ook weer dicht. Zie `01-serie-bijbel.md` |
 
 ## Open vragen
 - [ ] Titel van de serie?

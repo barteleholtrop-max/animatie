@@ -35,6 +35,7 @@ Eén keer per maand gebruiken we dit om `05-promptvragen.md` en `03-productie.md
 | 2026-12-08 | (Bart) | Wijds beeld simuleren met blur en bokeh geeft een cinematisch gevoel | Toegevoegd aan stijl-prompt, stijlgids en shotvragen |
 | 2026-12-08 | (Bart) | Onscherp element op de voorgrond geeft meer diepte | Toegevoegd aan stijl-prompt en shotvragen |
 | 2026-12-08 | (cursus) | Proefvideo's in 480p besparen veel credits | Vastgelegd in `03-productie.md` |
+| 2026-12-19 | (Bart) | Open loops: een vraag of onaf verhaal ("Weet je wat er toen gebeurde?", "Hij pakte de trekker en toen...", "Wat zou het mooi zijn als wij dit konden oplossen?") houdt kijkers vast | Nieuwe paragraaf in `01-serie-bijbel.md`, regel in het afleveringssjabloon en in `04-publicatie.md` |
 
 ## Maandelijkse evaluatie
 | Maand | Video's gemaakt | Gem. pogingen per shot | Wat veranderd in de vragenlijst | Nieuw niveau? |
